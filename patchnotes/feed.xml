@@ -3,10 +3,64 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-11-30T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.7.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/cquarry/1.29.6</id>
+    <title>cquarry 1.29.6: The search-fidelity wave (issues #30, #32, #33)</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/dragon-agents/1.7.2</id>
+    <title>dragon-agents 1.7.2: Charter-correctness batch (#26, #31, #33, #36, #42), five seats, all fenced and pinned in validate.py.</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/dragon-agents/1.7.1</id>
+    <title>dragon-agents 1.7.1: Validator and eval-infrastructure hardening (issues #28, #29, #30, #32), no charter changes.</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.6.3</id>
+    <title>lattice-music 6.6.3: genreMap's undo record is now written before the move it describes (issue #16):</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.6.2</id>
+    <title>lattice-music 6.6.2: Write-path hardening in the rating stripper and the FLAC-to-Opus converter, plus two workflow bugs in the ingest ritual and the lyrics fetcher (issues #17, #18, #20):</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.6.1</id>
+    <title>lattice-music 6.6.1: Machine-surface purity, selector hardening, four parser edge cases, and resume correctness (issues #15, #19, #21, #22):</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/vir-tui/2.5.3</id>
+    <title>vir-tui 2.5.3: Input-safety fixes from the 2026-12-01 issue sweep (#6, #7, #10, #11).</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/vir-tui/2.5.2</id>
+    <title>vir-tui 2.5.2: Rendering-geometry and pager-search fixes from the 2026-12-01 issue sweep (#4, #8, #1, #5).</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/vir-tui/2.5.1</id>
+    <title>vir-tui 2.5.1: Terminal-safety and color-gating fixes from the 2026-12-01 issue sweep (#2, #3). Behavior corrections that make the code honor the 2.5.0 contracts, not API changes; every consumer's plain interactive CLI is affected.</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-11-30/CalibreQuarry/3.97.0</id>
     <title>CalibreQuarry 3.97.0: Adopt cquarry 1.29.5: the read/write/batch fix wave (issue #79)</title>
@@ -251,60 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-11-23/opends/0.4.1</id>
     <title>opends ovr-map 0.4.1: `ovr-map` v0.4.1</title>
     <updated>2026-11-23T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-23/opends/da37d713de74</id>
-    <title>opends: Documentation audit and the daaki85 worklist</title>
-    <updated>2026-11-23T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-22/lattice-music/6.6.0</id>
-    <title>lattice-music 6.6.0: --exportDb: the library hierarchy as a SQLite database</title>
-    <updated>2026-11-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-21/bindery-cli/1.2.6</id>
-    <title>bindery-cli 1.2.6: The strip never takes a document's own numbering (issue #38: Don Juan lost 62 stanza numbers)</title>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-21/bindery-cli/1.2.5</id>
-    <title>bindery-cli 1.2.5: The pagination strip refuses layout it does not own (the All About Cake cookbook)</title>
-    <updated>2026-11-21T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/Commonplace/0.6.1</id>
-    <title>Commonplace 0.6.1: vir-gtk 1.5.0 adoption: the app-tier quiet-toggle shim is gone; the upstream default now does what it was fighting for.</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/Commonplace/0.6.0</id>
-    <title>Commonplace 0.6.0: The app rises, Phases 10-11 of the roadmap: the first GTK4 window, the live list, and the search-field state machine that is the whole reason the port exists.</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/Commonplace/0.5.0</id>
-    <title>Commonplace 0.5.0: The CLI arc, Phases 8-9 of the roadmap: the first runnable artifact.</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/Commonplace/0.4.0</id>
-    <title>Commonplace 0.4.0: The render boundary and export core, Phases 6-7 of the roadmap: with this release the engine is feature-complete (it loads, searches, sorts, filters, writes, tags, links, renders, and exports a notes folder, all headless), and the CLI and GUI arcs are next.</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/Docket/1.1.3</id>
-    <title>Docket 1.1.3: vir-gtk lock moved 1.4.3 → 1.5.0 (`d37ef6e`): the shared base sheet's checked/active default went quiet (upstream issue #1; state display stops spending the accent).</title>
-    <updated>2026-11-20T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
