@@ -3,10 +3,100 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-11-29T00:00:00Z</updated>
+  <updated>2026-11-30T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.7.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/CalibreQuarry/3.97.0</id>
+    <title>CalibreQuarry 3.97.0: Adopt cquarry 1.29.5: the read/write/batch fix wave (issue #79)</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/CalibreQuarry/3.96.5</id>
+    <title>CalibreQuarry 3.96.5: The EPUB 3 identifier pass: reconciled EPUBs stay EPUBCheck-clean because the surgery spells identifiers the EPUB 3 way</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/CalibreQuarry/3.96.4</id>
+    <title>CalibreQuarry 3.96.4: The companion-scripts pass: the DRM corpse verdict clears after a real heal, EPUB .xml spine documents read, and the scripts' CLI rough edges smooth out</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/CalibreQuarry/3.96.3</id>
+    <title>CalibreQuarry 3.96.3: The run-verb seams pass: the phase1 manifest stops discarding evidence, the cover ladder renders the CropBox, and the scripts dir survives the library cwd</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.3.0</id>
+    <title>bindery-cli 1.3.0: The intake pipeline sees page scans, asks the right consent, and reads EPUB 3 identifiers</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.14</id>
+    <title>bindery-cli 1.2.14: The rename composition: one layout, checked where it is written</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.13</id>
+    <title>bindery-cli 1.2.13: Foreign content stays foreign, and the strip reads documents by name</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.12</id>
+    <title>bindery-cli 1.2.12: The known-limitations release: five rewrites stop leaving their scope</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.11</id>
+    <title>bindery-cli 1.2.11: The audit battery's library mode tells the truth about unreadable books</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.10</id>
+    <title>bindery-cli 1.2.10: The backup ring copies first, an equal repair writes nothing, and a failed census refuses</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/cquarry/1.29.5</id>
+    <title>cquarry 1.29.5: The batch-semantics wave (issues #16, #18)</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/cquarry/1.29.4</id>
+    <title>cquarry 1.29.4: The write-side surgical wave (issues #17, #19)</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/cquarry/1.29.3</id>
+    <title>cquarry 1.29.3: The read-side wave (issues #20-#23)</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/dragon-agents/1.7.0</id>
+    <title>dragon-agents 1.7.0: The batch-research wave (roster 40: twenty-seven read-only, twelve chartered write seats, one multimodal judge), drafted by charter-architect from issue #21, the 2026-11-24/25 264-book wave's gap finding: the pipeline's heaviest recurring research ran through 24 unchartered general-purpose dispatches (~40M tokens), every one re-explaining the same standing rules.</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-11-30/dragon-agents/1.6.5</id>
+    <title>dragon-agents 1.6.5: Three charter patches from the standing debug-report duty, batched under the 2026-11-13 policy.</title>
+    <updated>2026-11-30T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-11-24/CalibreQuarry/3.96.2</id>
     <title>CalibreQuarry 3.96.2: The documentation audit pass: the role-split reorg, the drift fixes, and the quarry-wall logo</title>
@@ -215,96 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-11-20/Docket/1.1.3</id>
     <title>Docket 1.1.3: vir-gtk lock moved 1.4.3 → 1.5.0 (`d37ef6e`): the shared base sheet's checked/active default went quiet (upstream issue #1; state display stops spending the accent).</title>
     <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/Greyfall/0.1.0</id>
-    <title>Greyfall 0.1.0: Project Seeded</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/Quire/1.5.7</id>
-    <title>Quire 1.5.7: vir-gtk lock moved 1.4.3 → 1.5.0 (`d37ef6e`): the shared base sheet's checked/active default went quiet (upstream issue #1; state display stops spending the accent).</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/bindery-cli/1.2.4</id>
-    <title>bindery-cli 1.2.4: The cover analyzer resolves hrefs against the OPF (issue #36)</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/bindery-cli/1.2.3</id>
-    <title>bindery-cli 1.2.3: The census cap fix: observe against epubcheck 5.4.0</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/dragon-agents/1.6.2</id>
-    <title>dragon-agents 1.6.2: One charter patch from the standing debug-report duty (issue #12): the pixel-judge Bash allowlist gains `magick` (`convert` as the ImageMagick 6 name) so a dispatch can crop a capture region and print channel statistics instead of eyeballing a low-amplitude artifact (recorded live on a phase-10 window acceptance, where the seat could not quantify a faint ghost region because only full-file `identify` was allowlisted).</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/dragon-agents/1.6.1</id>
-    <title>dragon-agents 1.6.1: Four charter patches from the standing debug-report duty, batched under the 2026-11-13 policy.</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-20/vir-gtk/1.5.0</id>
-    <title>vir-gtk 1.5.0: The base sheet's checked default goes quiet: state display stops spending the accent (issue #1).</title>
-    <updated>2026-11-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-18/annals/0.7.0</id>
-    <title>annals 0.7.0: The Adoption section: package download totals in the record, so the work log shows reach alongside the work.</title>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-18/dragon-agents/1.6.0</id>
-    <title>dragon-agents 1.6.0: The comparative-design and marketing wave: one new read-only seat, the fleet's first in-repo authored skill, four charter patches from the comparative seat-design report, the evals convention, and a README rebuilt for readability.</title>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-18/dragon-agents/1.5.0</id>
-    <title>dragon-agents 1.5.0: The life-domains wave plus the fleet's first vendored skills: two new read-only seats, one shared charter line on every charter, and skills/ in the repo.</title>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-18/dragon-agents/1.4.0</id>
-    <title>dragon-agents 1.4.0: The issue-and-propagation wave: five new seats drafted by charter-architect from the roster-expansion campaign (a 28-source prior-art report, a full sweep of the workspace's workflow corpus, and usage mining), riding one release with a release-auditor method patch.</title>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-18/dragon-agents/1.3.4</id>
-    <title>dragon-agents 1.3.4: One shared charter line across all thirty agents, from the standing debug-report duty (issue #7): zsh shell discipline.</title>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-18/whisker-street/0.8.0</id>
-    <title>whisker-street 0.8.0: The bot entry point answers `--help` and `--version` before the environment is read (issue #1): a machine with no `DISCORD_TOKEN` configured now gets the usage text or the version string instead of a `ConfigError` traceback.</title>
-    <updated>2026-11-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-17/Atrium/0.77.0</id>
-    <title>Atrium 0.77.0: fixture guard + consumer-wave catch-up</title>
-    <updated>2026-11-17T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-17/CalibreQuarry/3.93.0</id>
-    <title>CalibreQuarry 3.93.0: The evidence extractor widens past a late copyright leaf (issue #70)</title>
-    <updated>2026-11-17T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
