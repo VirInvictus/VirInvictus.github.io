@@ -3,10 +3,52 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2026-12-02T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.7.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.98.7</id>
+    <title>CalibreQuarry 3.98.7: The silent surfaces speak: the TUI recovers from a corrupt saved database, --output works on the JSON modes, the fts JSON trailer moves to stderr, --export forwards --show-author-details, and plugin run's --apply can no longer clobber the top level (issues #92, #102, #95, #109)</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.98.6</id>
+    <title>CalibreQuarry 3.98.6: The companion scripts stop lying at six seams: piped authors read as display names, the screen cuts brackets before splitting, stamp_pdf accepts qpdf's warning exit, the duplicate-content scan fits in RAM, the 1988 Act is not a copyright year, and extensionless spine docs are content (issues #88, #89, #90, #94, #105, #110)</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.98.5</id>
+    <title>CalibreQuarry 3.98.5: The run path recovers instead of stranding: an interrupted phase 2 resumes from a journal, phase 3's answer file validates before it writes, and the bindery re-drive is scoped to the manifest's own files (issues #91, #98, #108)</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/bindery-cli/1.5.0</id>
+    <title>bindery-cli 1.5.0: The resource graph sees the whole book, and a renamed id stops stranding its accessibility references</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/bindery-cli/1.4.0</id>
+    <title>bindery-cli 1.4.0: The sweep folds into the tool, the styling gets one surface, and the hot loops stop rescanning</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/CalibreQuarry/3.98.4</id>
+    <title>CalibreQuarry 3.98.4: The file-side verbs stop lying about failure: a failed merge keeps the duplicate, polish can no longer corrupt a library EPUB, flush re-syncs the sizes it invalidates, and the url rung refuses non-web schemes (issues #85, #86, #87)</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/CalibreQuarry/3.98.3</id>
+    <title>CalibreQuarry 3.98.3: The write rails tighten: a blank selector can no longer authorize a whole-library write, concurrent backups can no longer share a restore point, and the directory exporters can no longer write inside the library tree (issues #99, #96, #93)</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-01/CalibreQuarry/3.98.2</id>
     <title>CalibreQuarry 3.98.2: The bindery integration: trouble books stop being auto-approved, the re-drive applies what phase 1 previewed, and the mechanical pass reads bindery's real exit contract (issues #83, #84, #97, #80)</title>
@@ -38,6 +80,18 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/bindery-cli/1.3.5</id>
+    <title>bindery-cli 1.3.5: The rename rewrite escapes the ampersands its rebuilt references carry</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/bindery-cli/1.3.4</id>
+    <title>bindery-cli 1.3.4: Extensionless spine documents count as prose, and the dependency floors move</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-01/bindery-cli/1.3.3</id>
     <title>bindery-cli 1.3.3: The oracle budget survives a slow book, and the detectors read the real formats</title>
     <updated>2026-12-01T00:00:00Z</updated>
@@ -52,6 +106,12 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-01/bindery-cli/1.3.1</id>
     <title>bindery-cli 1.3.1: The default pass keeps its text, the scope flag keeps its scope, and backups keep their books</title>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-01/cquarry/1.32.0</id>
+    <title>cquarry 1.32.0: Issue #35 completion and #36 module decomposition</title>
     <updated>2026-12-01T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -245,66 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.11</id>
     <title>bindery-cli 1.2.11: The audit battery's library mode tells the truth about unreadable books</title>
     <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.10</id>
-    <title>bindery-cli 1.2.10: The backup ring copies first, an equal repair writes nothing, and a failed census refuses</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/cquarry/1.29.5</id>
-    <title>cquarry 1.29.5: The batch-semantics wave (issues #16, #18)</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/cquarry/1.29.4</id>
-    <title>cquarry 1.29.4: The write-side surgical wave (issues #17, #19)</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/cquarry/1.29.3</id>
-    <title>cquarry 1.29.3: The read-side wave (issues #20-#23)</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/dragon-agents/1.7.0</id>
-    <title>dragon-agents 1.7.0: The batch-research wave (roster 40: twenty-seven read-only, twelve chartered write seats, one multimodal judge), drafted by charter-architect from issue #21, the 2026-11-24/25 264-book wave's gap finding: the pipeline's heaviest recurring research ran through 24 unchartered general-purpose dispatches (~40M tokens), every one re-explaining the same standing rules.</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/dragon-agents/1.6.5</id>
-    <title>dragon-agents 1.6.5: Three charter patches from the standing debug-report duty, batched under the 2026-11-13 policy.</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-24/CalibreQuarry/3.96.2</id>
-    <title>CalibreQuarry 3.96.2: The documentation audit pass: the role-split reorg, the drift fixes, and the quarry-wall logo</title>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-24/CalibreQuarry/3.96.1</id>
-    <title>CalibreQuarry 3.96.1: Re-tag at green: the v3.96.0 tag carried a red-CI lint miss</title>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-24/CalibreQuarry/3.96.0</id>
-    <title>CalibreQuarry 3.96.0: Multi-file plugins: the loader's package half</title>
-    <updated>2026-11-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-24/CalibreQuarry/3.95.3</id>
-    <title>CalibreQuarry 3.95.3: The WriteGate carries the merge-field seams the actions half needs</title>
-    <updated>2026-11-24T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
