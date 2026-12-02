@@ -6,7 +6,7 @@ description: "A Soulver-style notepad calculator for Linux: prose and math share
 permalink: /codex/quire/
 ---
 
-<p class="codex-meta">Rust <span class="stack-sep">·</span> GTK4 <span class="stack-sep">·</span> <span class="status">shipping · v1.5.7</span></p>
+<p class="codex-meta">Rust <span class="stack-sep">·</span> GTK4 <span class="stack-sep">·</span> <span class="status">shipping · v1.5.9</span></p>
 
 <div class="codex-plate">
   <img src="{{ '/assets/img/quire-welcome.webp' | relative_url }}" alt="Quire's welcome sheet: the tour with live answers in a right-hand column" loading="lazy">
@@ -18,6 +18,6 @@ The evaluator is written for the way people actually scribble. Variables and bar
 
 The menu ships worked templates (a mortgage walkthrough whose summary cites its own derivation, a freelance invoice with discount and VAT, a budget with variance, a portfolio, a trip planner, a scientist's lab notebook), and `quire-cli` turns any sheet into its answers column as text or JSON for terminals and agents.
 
-Two crates: `quire-eval`, the UI-free engine, behind `quire`, a plain GTK4 app with no libadwaita, styled by [vir-gtk](/codex/vir-gtk/) like the rest of the collection.
+`quire-eval` is the UI-free engine shared by `quire-cli` and `quire`, a plain GTK4 app with no libadwaita, styled by [vir-gtk](/codex/vir-gtk/) like the rest of the collection.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/Quire">github.com/VirInvictus/Quire →</a></p>
