@@ -8,6 +8,30 @@
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.7.0</generator>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.102.0</id>
+    <title>CalibreQuarry 3.102.0: `calibredb` parity deepening over `cquarry &gt;= 1.32.0` (issue #104)</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.101.0</id>
+    <title>CalibreQuarry 3.101.0: Architectural refactoring and plugin API v4 ergonomics (issue #103)</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.100.0</id>
+    <title>CalibreQuarry 3.100.0: Full `vir-tui &gt;= 2.6.0` adoption and large-library optimizations (issue #100)</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.99.0</id>
+    <title>CalibreQuarry 3.99.0: Dependency floors: cquarry &gt;= 1.32.0 and bindery &gt;= 1.3.2 (issues #111, #112)</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.98.7</id>
     <title>CalibreQuarry 3.98.7: The silent surfaces speak: the TUI recovers from a corrupt saved database, --output works on the JSON modes, the fts JSON trailer moves to stderr, --export forwards --show-author-details, and plugin run's --apply can no longer clobber the top level (issues #92, #102, #95, #109)</title>
     <updated>2026-12-02T00:00:00Z</updated>
@@ -26,6 +50,18 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/Docket/1.1.5</id>
+    <title>Docket 1.1.5: New from Template opens the chosen template in an untitled window.</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/Docket/1.1.4</id>
+    <title>Docket 1.1.4: Autosave and Save As finish writing a replacement before committing it to disk.</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-02/bindery-cli/1.6.0</id>
     <title>bindery-cli 1.6.0: The OPF-hygiene flags, an advisory accessibility lens, and a window into the diff</title>
     <updated>2026-12-02T00:00:00Z</updated>
@@ -40,6 +76,66 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-02/bindery-cli/1.4.0</id>
     <title>bindery-cli 1.4.0: The sweep folds into the tool, the styling gets one surface, and the hot loops stop rescanning</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.7.0</id>
+    <title>cquarry-plugins 0.7.0: Released 2026-12-02. Resolves issues #7 and #9 (`extract_isbn` 0.4.0, `find_duplicates` 0.6.0, `quality_check` 0.7.0).</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.6.0</id>
+    <title>cquarry-plugins 0.6.0: Released 2026-12-02. Resolves issue #6 and the in-repo items of issue #5 (`extract_isbn` 0.3.0, `find_duplicates` 0.5.0, `quality_check` 0.6.0).</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.5.4</id>
+    <title>cquarry-plugins 0.5.4: Released 2026-12-02. Fixes issues #2 and #3 in `quality_check` (manifest 0.5.2).</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.5.3</id>
+    <title>cquarry-plugins 0.5.3: Released 2026-12-02. Fixes issue #4 and adopts CalibreQuarry 3.98.1's mandatory `WriteGate.apply(..., backup_dir=...)` rail across all three plugins.</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/eff4ec839775</id>
+    <title>opends: Reference corrections</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/0.9.9</id>
+    <title>opends save-inspect 0.9.9: Document all 60 DS1 SAVE chunks using the executable's pointer and size tables.</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/0.1.1</id>
+    <title>opends xmi2mid 0.1.1: Assign unique output names before converting a batch.</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/0.1.2</id>
+    <title>opends opends 0.1.2: Make `opends find` match literal, case-sensitive substrings, including punctuation and backslashes.</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/0.9.8</id>
+    <title>opends save-inspect 0.9.8: Preserve every previous save when edits share a modification timestamp.</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/raindrop-cli/0.7.1</id>
+    <title>raindrop-cli 0.7.1: CLI fixes for bulk operations and batch imports (issues #1 and #2).</title>
     <updated>2026-12-02T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -209,102 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.7.0</id>
     <title>lattice-music 6.7.0: The last three standalone scripts folded into the package as write modes, so PyPI, pipx, and PyInstaller users get the whole toolkit (issue #24; spec.md §4/§5/§6 amended before any code):</title>
     <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.6.3</id>
-    <title>lattice-music 6.6.3: genreMap's undo record is now written before the move it describes (issue #16):</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.6.2</id>
-    <title>lattice-music 6.6.2: Write-path hardening in the rating stripper and the FLAC-to-Opus converter, plus two workflow bugs in the ingest ritual and the lyrics fetcher (issues #17, #18, #20):</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.6.1</id>
-    <title>lattice-music 6.6.1: Machine-surface purity, selector hardening, four parser edge cases, and resume correctness (issues #15, #19, #21, #22):</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/vir-tui/2.6.0</id>
-    <title>vir-tui 2.6.0: The hacker theme preset from the 2026-12-01 issue sweep (#12), Brandon's call to build it despite the feature-development-closed status (the consumer adoption issues keep their theme clause).</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/vir-tui/2.5.4</id>
-    <title>vir-tui 2.5.4: Maintenance from the 2026-12-01 issue sweep (#9): contract-doc truth, tighter theme validation, and hot-path work for the large-report pagers CalibreQuarry drives.</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/vir-tui/2.5.3</id>
-    <title>vir-tui 2.5.3: Input-safety fixes from the 2026-12-01 issue sweep (#6, #7, #10, #11).</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/vir-tui/2.5.2</id>
-    <title>vir-tui 2.5.2: Rendering-geometry and pager-search fixes from the 2026-12-01 issue sweep (#4, #8, #1, #5).</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/vir-tui/2.5.1</id>
-    <title>vir-tui 2.5.1: Terminal-safety and color-gating fixes from the 2026-12-01 issue sweep (#2, #3). Behavior corrections that make the code honor the 2.5.0 contracts, not API changes; every consumer's plain interactive CLI is affected.</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/CalibreQuarry/3.97.0</id>
-    <title>CalibreQuarry 3.97.0: Adopt cquarry 1.29.5: the read/write/batch fix wave (issue #79)</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/CalibreQuarry/3.96.5</id>
-    <title>CalibreQuarry 3.96.5: The EPUB 3 identifier pass: reconciled EPUBs stay EPUBCheck-clean because the surgery spells identifiers the EPUB 3 way</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/CalibreQuarry/3.96.4</id>
-    <title>CalibreQuarry 3.96.4: The companion-scripts pass: the DRM corpse verdict clears after a real heal, EPUB .xml spine documents read, and the scripts' CLI rough edges smooth out</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/CalibreQuarry/3.96.3</id>
-    <title>CalibreQuarry 3.96.3: The run-verb seams pass: the phase1 manifest stops discarding evidence, the cover ladder renders the CropBox, and the scripts dir survives the library cwd</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.3.0</id>
-    <title>bindery-cli 1.3.0: The intake pipeline sees page scans, asks the right consent, and reads EPUB 3 identifiers</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.14</id>
-    <title>bindery-cli 1.2.14: The rename composition: one layout, checked where it is written</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.13</id>
-    <title>bindery-cli 1.2.13: Foreign content stays foreign, and the strip reads documents by name</title>
-    <updated>2026-11-30T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-11-30/bindery-cli/1.2.12</id>
-    <title>bindery-cli 1.2.12: The known-limitations release: five rewrites stop leaving their scope</title>
-    <updated>2026-11-30T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
