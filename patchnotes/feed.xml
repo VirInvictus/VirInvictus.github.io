@@ -3,10 +3,82 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.7.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/CalibreQuarry/4.0.0</id>
+    <title>CalibreQuarry 4.0.0: Installed intake commands (#101)</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/CalibreQuarry/3.103.1</id>
+    <title>CalibreQuarry 3.103.1: Reconcile EPUBs whose container uses single quotes for the rootfile path or whose OPF uses a namespace prefix on its metadata element (#114).</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/CalibreQuarry/3.103.0</id>
+    <title>CalibreQuarry 3.103.0: Host APIs for cquarry-plugins issues #1 and #8</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/Commonplace/0.6.3</id>
+    <title>Commonplace 0.6.3: Serialize overlapping CLI appends on Linux before reading the note.</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/Commonplace/0.6.2</id>
+    <title>Commonplace 0.6.2: Reject missing option values before a following long flag.</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry/1.33.1</id>
+    <title>cquarry 1.33.1: Fix database discovery when the settings file cannot be written (#37).</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry/1.33.0</id>
+    <title>cquarry 1.33.0: Add `WritableCalibreDB.replace_format_file` for the CalibreQuarry plugin migration.</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.12.0</id>
+    <title>cquarry-plugins 0.12.0: Released 2026-12-03. Completes issue #8 with Manage Series.</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.11.0</id>
+    <title>cquarry-plugins 0.11.0: Released 2026-12-03. Ships Modify EPUB for issue #8.</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.10.0</id>
+    <title>cquarry-plugins 0.10.0: Released 2026-12-03. Ships Count Pages for issue #8.</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.9.0</id>
+    <title>cquarry-plugins 0.9.0: Released 2026-12-03. Completes the optional script migration in issue #1.</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.8.0</id>
+    <title>cquarry-plugins 0.8.0: Released 2026-12-03. Ships the read-only curation tools from issue #1.</title>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.102.0</id>
     <title>CalibreQuarry 3.102.0: `calibredb` parity deepening over `cquarry &gt;= 1.32.0` (issue #104)</title>
@@ -232,78 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-01/cquarry/1.29.9</id>
     <title>cquarry 1.29.9: The read-parity wave (issues #34, #25)</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/cquarry/1.29.8</id>
-    <title>cquarry 1.29.8: The write-side file-safety wave (issues #27, #29, #26)</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/cquarry/1.29.7</id>
-    <title>cquarry 1.29.7: The commit-integrity wave (issues #24, #28)</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/cquarry/1.29.6</id>
-    <title>cquarry 1.29.6: The search-fidelity wave (issues #30, #32, #33)</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/dragon-agents/1.7.5</id>
-    <title>dragon-agents 1.7.5: CI charter-bump gate (#41), the second half of the #32 consider-clause parked at v1.7.1.</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/dragon-agents/1.7.4</id>
-    <title>dragon-agents 1.7.4: Search-and-probe craft batch (#39, #40, #43, #44), three seats, all pinned in validate.py, all filed from the 2026-12-01 vir-tui dispatch debug reports.</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/dragon-agents/1.7.3</id>
-    <title>dragon-agents 1.7.3: Method-upgrade batch (#27, #35, #34, #37), three seats, all pinned in validate.py.</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/dragon-agents/1.7.2</id>
-    <title>dragon-agents 1.7.2: Charter-correctness batch (#26, #31, #33, #36, #42), five seats, all fenced and pinned in validate.py.</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/dragon-agents/1.7.1</id>
-    <title>dragon-agents 1.7.1: Validator and eval-infrastructure hardening (issues #28, #29, #30, #32), no charter changes.</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.8.1</id>
-    <title>lattice-music 6.8.1: vir-tui floor raised to `&gt;=2.6.0` on Brandon's word, so the hacker theme is a supported surface for every lattice user: `VIR_TUI_THEME=hacker` styles the CLI formatters and the curses TUI's glyphs natively through vir-tui (no lattice-side code or flag; the environment variable is vir-tui's own mechanism).</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/0fc530adea92</id>
-    <title>lattice-music: no version bump: sweep close-out</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.8.0</id>
-    <title>lattice-music 6.8.0: The large-library performance pass and the vir-tui adoption (issue #23), plus the vir-tui floor bump the companion sweep filed (issue #25):</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/lattice-music/6.7.0</id>
-    <title>lattice-music 6.7.0: The last three standalone scripts folded into the package as write modes, so PyPI, pipx, and PyInstaller users get the whole toolkit (issue #24; spec.md §4/§5/§6 amended before any code):</title>
     <updated>2026-12-01T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
