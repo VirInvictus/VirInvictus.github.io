@@ -547,9 +547,37 @@ pre::-webkit-scrollbar-thumb:hover { background: var(--surface2); }
 }
 .post__back a:hover { color: var(--yellow); }
 
+/* Keep wide Annals tables scrollable without widening the whole page. */
+.annals-table { display: contents; }
+.annals-table:focus-visible { outline: 1px solid var(--peach); }
+
+@media (max-width: 900px) {
+  .codex--annals { overflow-wrap: anywhere; }
+  .annals-table {
+    display: block;
+    overflow-x: auto;
+    margin: 1.2em 0;
+  }
+  .annals-table table {
+    min-width: 720px;
+    margin: 0;
+    overflow-wrap: normal;
+  }
+}
+
 /* ────────────── Mobile ────────────── */
 @media (max-width: 600px) {
-  body { padding: 32px 14px 60px; font-size: 16px; line-height: 1.65; }
+  body {
+    /* A fixed background can clip when mobile browser toolbars move. */
+    background-color: #060606;
+    background-attachment: scroll;
+    background-repeat: no-repeat;
+    background-size: 100% 100vh;
+    background-size: 100% 100svh;
+    padding: 32px 14px 60px;
+    font-size: 16px;
+    line-height: 1.65;
+  }
   .masthead { padding: 1.4em 1em 1.1em; }
   .masthead__title { font-size: 1.65rem; letter-spacing: 0.14em; }
   .masthead__exlibris { font-size: 0.68rem; letter-spacing: 0.16em; }

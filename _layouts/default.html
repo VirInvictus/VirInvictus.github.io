@@ -25,8 +25,13 @@
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  <main class="codex" role="main">
-    {{ content }}
+  <main class="codex{% if page.url == '/patchnotes/' %} codex--annals{% endif %}" role="main">
+    {% if page.url == '/patchnotes/' %}
+      {% comment %}Wrap Kramdown's tables after rendering; Annals owns the source Markdown.{% endcomment %}
+      {{ content | replace: '<table>', '<div class="annals-table" role="group" aria-label="Annals table" tabindex="0"><table>' | replace: '</table>', '</table></div>' }}
+    {% else %}
+      {{ content }}
+    {% endif %}
   </main>
   <footer class="colophon" role="contentinfo">
     Source Serif 4 <span class="sigils__sep">·</span> IBM Plex Mono <span class="sigils__sep">·</span> <a href="https://github.com/VirInvictus">github.com/VirInvictus</a> <span class="sigils__sep">·</span> <a href="https://mastodon.social/@Bdkl">@Bdkl@mastodon.social</a> <span class="sigils__sep">·</span> <a href="https://www.linkedin.com/in/bdkl/">linkedin.com/in/bdkl</a> <span class="sigils__sep">·</span> Hosted by GitHub Pages <span class="sigils__sep">·</span> MMXXVI
