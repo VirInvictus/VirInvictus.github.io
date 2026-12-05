@@ -3,10 +3,22 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-04T00:00:00Z</updated>
+  <updated>2026-12-05T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.7.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-05/Carrel-calibre-web/0.6.50</id>
+    <title>Carrel-calibre-web 0.6.50: The cquarry 1.32.0 CI pin</title>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-05/Hermitage/1.8.10</id>
+    <title>Hermitage 1.8.10: cquarry 1.32.0 minimum for pip installs</title>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-04/CalibreQuarry/4.1.0</id>
     <title>CalibreQuarry 4.1.0: Add gated book-path repair for plugins through `PlanGate.plan_update_path` and adopt `cquarry &gt;= 1.34.0` (issue #113).</title>
@@ -292,18 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-01/CalibreQuarry/3.98.3</id>
     <title>CalibreQuarry 3.98.3: The write rails tighten: a blank selector can no longer authorize a whole-library write, concurrent backups can no longer share a restore point, and the directory exporters can no longer write inside the library tree (issues #99, #96, #93)</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/CalibreQuarry/3.98.2</id>
-    <title>CalibreQuarry 3.98.2: The bindery integration: trouble books stop being auto-approved, the re-drive applies what phase 1 previewed, and the mechanical pass reads bindery's real exit contract (issues #83, #84, #97, #80)</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/CalibreQuarry/3.98.1</id>
-    <title>CalibreQuarry 3.98.1: The plugin trust boundary: the plan face carries no apply, the apply rails are real, and update gates before it overwrites (issues #81, #82; #102 part 4)</title>
     <updated>2026-12-01T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
