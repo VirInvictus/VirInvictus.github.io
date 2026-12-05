@@ -6,7 +6,7 @@ description: "A domain-agnostic Rust library for parsing Calibre-style search ex
 permalink: /codex/vir-search/
 ---
 
-<p class="codex-meta">Rust <span class="stack-sep">·</span> <span class="status status--complete">complete · v1.4.3</span></p>
+<p class="codex-meta">Rust <span class="stack-sep">·</span> <span class="status status--complete">complete</span></p>
 
 One search grammar serves three applications, and this is the library that parses it: Calibre-style search expressions in, a typed Abstract Syntax Tree (AST) out.
 

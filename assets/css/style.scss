@@ -132,9 +132,8 @@ body {
 }
 
 /* ────────────── Toplines ────────────── */
-/* The front door's running head: the canon line links /canon/, the annals
-   line links /patchnotes/. Both mirror the sigils strip so the three lines
-   read as one head, with the base peach link affordance. */
+/* Running-head links mirror the sigils strip. */
+.writing-topline,
 .canon-topline,
 .influences-topline,
 .stacks-topline,
@@ -147,6 +146,7 @@ body {
   text-transform: uppercase;
   line-height: 2;
 }
+.writing-topline,
 .canon-topline { margin-bottom: 0.4em; }
 .influences-topline { margin-bottom: 0.4em; }
 .stacks-topline { margin-bottom: 0.4em; }

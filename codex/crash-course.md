@@ -6,7 +6,7 @@ description: "An arcade aircraft-crash damage-maximizer: line up a failing airli
 permalink: /codex/crash-course/
 ---
 
-<p class="codex-meta">Godot 4.7 <span class="stack-sep">·</span> GDScript <span class="stack-sep">·</span> <span class="status">active · v0.18.0</span></p>
+<p class="codex-meta">Godot 4.7 <span class="stack-sep">·</span> GDScript <span class="stack-sep">·</span> <span class="status">active</span></p>
 
 An arcade aircraft-crash damage-maximizer: line up a failing airliner on the densest target you can find, commit past the point of no return, and turn one bad flight into the biggest damage total you can. Buildings, traffic, parked planes, a whole city waiting at the end of the approach: Burnout's crash mode, rebuilt around aircraft.
 

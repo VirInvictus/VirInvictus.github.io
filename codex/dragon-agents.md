@@ -2,13 +2,15 @@
 layout: codex
 image: /assets/img/og-card.png
 title: "dragon-agents"
-description: "A local ZCode plugin of thirty-eight research subagents: twenty-seven read-only, one multimodal judge, ten carrying chartered write lanes under structural fences. The main thread still decides; now some of the fixing scales."
+description: "Research, review, and release agents in two editions: ZCode and Codex. Separate rosters and routing, with explicit limits on writes."
 permalink: /codex/dragon-agents/
 ---
 
-<p class="codex-meta">Markdown <span class="stack-sep">·</span> Python (stdlib) <span class="stack-sep">·</span> <span class="status">active · v1.6.2</span></p>
+<p class="codex-meta">Markdown <span class="stack-sep">·</span> Python (stdlib) <span class="stack-sep">·</span> <span class="status">active</span></p>
 
-The research half of the agent workflow, packaged. dragon-agents is a local plugin for the ZCode agent client: thirty-eight subagents. Twenty-seven are read-only: restricted to Read and Bash, forbidden from committing or spawning subagents of their own; they gather and report. One judges pixels: the multimodal acceptance seat reads app, game, and desktop captures against a stated bar. Ten carry chartered write lanes, and every lane runs inside a structural fence: a named scope, a clean-tree precondition, a re-verification step, and never a commit. The point is unchanged, only sharper: writes are safe exactly where the gate is structural, so the fences let the fixing scale without the deciding moving an inch.
+Dragon-agents ships two editions: [ZCode](https://github.com/VirInvictus/dragon-agents/tree/main/zcode) and [Codex](https://github.com/VirInvictus/dragon-agents/tree/main/codex). Each has its own roster, routing, installation guide, and release line. I use them to map a repo before working on it and to put evidence behind a finding before it blocks a release.
+
+The history below follows the original ZCode edition. By the v1.6 release it had thirty-eight subagents. Twenty-seven are read-only: restricted to Read and Bash, forbidden from committing or spawning subagents of their own; they gather and report. One judges pixels: the multimodal acceptance seat reads app, game, and desktop captures against a stated bar. Ten carry chartered write lanes, and every lane runs inside a structural fence: a named scope, a clean-tree precondition, a re-verification step, and never a commit. The point is unchanged, only sharper: writes are safe exactly where the gate is structural, so the fences let the fixing scale without the deciding moving an inch.
 
 - **repo-cartographer**: a structured repo map (layout, stack, conventions, tests, risk areas) before planning sessions.
 - **doc-drift-auditor**: standard-layout docs versus code reality: VERSION sync, roadmap boxes, spec claims, patchnotes hygiene.
@@ -27,6 +29,6 @@ v0.8.0 through v1.1.0 amended the founding rule, deliberately and in the open. *
 
 The later waves finished the read side, opened the publish lane, and patched the fences in the open. v1.4.0 added **issue-census** (a fleet census of open issues with duplicate clusters and label-triage verdicts), **fleet-sync-auditor** (four-tier reference-docs propagation after a release), and **upstream-triage** (an upstream window clustered into a port worklist), plus **release-executor**, the write axis's first post-saturation seat: the mechanical tag-and-release half on a dispatcher order, after release-auditor calls the release ready, never a force-push and never a re-tag. The same wave shipped **pixel-judge**, the roster's multimodal judge. The v1.5.0 life wave added **vault-archivist** (read-only Obsidian vault hygiene) and **subscription-watchdog** (renewal audits over exported statement CSVs), and vendored seven official Obsidian skills under the plugin. v1.6.0 closed the roster at thirty-eight with **repo-marketer**, the launch desk whose channel-native drafts land in the dispatch and the human posts, and the in-repo herald skill beside it. The patch releases since tuned the fences themselves: a snapshot-staleness rule for the audit seats, a publish-workflow race branch for release-executor, and a measured pixel-statistics rung for pixel-judge.
 
-A stdlib-only structure validator (both manifests plus every agent charter: frontmatter fields, per-class tool sets, the read-only line for readers, the fence literals each write class must carry, the no-subagent line everywhere, and the thirty-eight-agent roster) runs in CI on every push, and the repo documents the proven plugin refresh procedure end to end. Built for personal use; installed through a directory marketplace.
+Each edition has its own validator and tests. ZCode installs through a marketplace plugin. The Codex guide covers profile routing and repo-scoped discovery. Follow the guide for the edition you actually run.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/dragon-agents">github.com/VirInvictus/dragon-agents →</a></p>

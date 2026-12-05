@@ -6,7 +6,7 @@ description: "A Discord stock market where the members are the stocks: presence-
 permalink: /codex/whisker-street/
 ---
 
-<p class="codex-meta">Python <span class="stack-sep">·</span> discord.py <span class="stack-sep">·</span> aiosqlite <span class="stack-sep">·</span> <span class="status">active · v0.8.0</span></p>
+<p class="codex-meta">Python <span class="stack-sep">·</span> discord.py <span class="stack-sep">·</span> aiosqlite <span class="stack-sep">·</span> <span class="status">active</span></p>
 
 A Discord stock market where the server members are the stocks. Every member gets a ticker and their price moves with real presence: time in voice channels and chat activity, not raw message spam. Everyone else buys and sells them, settling against a brokerage ledger that can be funded from an external economy bot's currency.
 

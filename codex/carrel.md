@@ -6,7 +6,7 @@ description: "A carrel is a private desk in a library, and that is the whole des
 permalink: /codex/carrel/
 ---
 
-<p class="codex-meta">CSS <span class="stack-sep">·</span> docs <span class="stack-sep">·</span> <span class="status status--shipping">shipping · v0.9.10</span></p>
+<p class="codex-meta">CSS <span class="stack-sep">·</span> docs <span class="stack-sep">·</span> <span class="status status--shipping">shipping</span></p>
 
 A carrel is a private desk in a library, and that is the whole design brief: no accounts, no sharing, no dashboard. One reader, ten thousand books, and an interface that stays out of the book's way. Built on [calibre-web](https://github.com/janeczku/calibre-web), it has since become a different program.
 
