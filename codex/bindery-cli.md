@@ -2,17 +2,17 @@
 layout: codex
 image: /assets/img/og-card.png
 title: "bindery-cli"
-description: "A command-line surgeon for malformed EPUBs: deterministic fixes confirmed by epubcheck, library sweeps in minutes through a persistent Java daemon, and atomic installs back into Calibre."
+description: "A command-line surgeon for malformed EPUBs: deterministic fixes confirmed by epubcheck or epubveri, library sweeps in minutes through a persistent Java daemon, and atomic installs back into Calibre."
 permalink: /codex/bindery/
 ---
 
-<p class="codex-meta">Python (tqdm, vir-tui) <span class="stack-sep">·</span> epubcheck <span class="stack-sep">·</span> <span class="status status--shipping">shipping · v1.2.9</span></p>
+<p class="codex-meta">Python (tqdm, vir-tui) <span class="stack-sep">·</span> epubcheck (default), epubveri (optional) <span class="stack-sep">·</span> <span class="status status--shipping">shipping · v1.9.0</span></p>
 
 <div class="codex-plate">
   <img src="{{ '/assets/img/bindery-cli-sweep.webp' | relative_url }}" alt="bindery-cli's dry-run library sweep: per-book epubcheck results above a summary table ending in 'no files written'" loading="lazy">
 </div>
 
-A command-line surgeon for malformed EPUBs. The fixes are deterministic and cover everything from simple XML violations (self-closing void elements, numeric entity conversion, `id` colon replacements) to complex structural repairs (unwrapping illegal HTML tags, duplicate `playOrder` rewriting). Each fix lands only if [epubcheck](https://github.com/w3c/epubcheck) confirms the patient actually improved. epubcheck stays an external oracle, but bindery-cli invokes it through a persistent, transparent Java daemon that validates thousands of books in minutes without the JVM startup penalty.
+A command-line surgeon for malformed EPUBs. The fixes are deterministic and cover everything from simple XML violations (self-closing void elements, numeric entity conversion, `id` colon replacements) to complex structural repairs (unwrapping illegal HTML tags, duplicate `playOrder` rewriting). The repair gate uses epubcheck by default. A persistent Java daemon lets it validate thousands of books in minutes without the JVM startup penalty. `bindery config --oracle epubveri` selects the installed Rust validator for the repair gate and the library census. The census can compare finding IDs across validators. [epubcheck](https://github.com/w3c/epubcheck) · [epubveri](https://github.com/veripublica/epubveri)
 
 Built to operate inside a Calibre library without breaking it, using **[cquarry](/codex/cquarry/)** for database integration (the same engine powering **[CalibreQuarry](/codex/calibrequarry/)** and **[Hermitage](/codex/hermitage/)**): the `--install-to-calibre` mode installs the repaired file atomically through cquarry's write module, re-registering the format row in a single transaction so the stored size stays truthful and Calibre regenerates its sidecar on next start (no external `calibredb` call involved), with a safe in-place fallback when the database cannot confirm the book. Opt-in lossy modes (`--strip-pagination`, `--strip-watermarks`, `--unwrap-illegal-tags`) go further, systematically removing baked-in page numbers, distributor stamps, and invalid HTML tags across an entire library, guarded by safety nets; since v0.45.0 the per-book JSON records carry the structured fix breakdown (the fixes list, NCX UID syncs, watermark refusals), so downstream audits read data instead of parsing summary substrings. It also includes text auditing, replacing the former standalone `oceanstrip` and `audit_epub` tools. The `bindery observe` census watches the whole library in one pass, and its final cycle marked the 1.0 release: zero fatal books left in the archive, every finding class in the census dispositioned, and a stability contract in the spec promising the flag surface stays additive from here. The post-1.0 patches keep landing inside that contract: the delimiter-damage repair (v1.1.0), the dead-font drop for converter-ghosted `@font-face` declarations (v1.2.0), and a run of reference-and-prune fixes through v1.2.8, all additive to the flag surface.
 

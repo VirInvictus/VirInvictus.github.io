@@ -6,7 +6,7 @@ description: "A Rust/GTK4 port of the Notational Velocity line: one search field
 permalink: /codex/commonplace/
 ---
 
-<p class="codex-meta">Rust <span class="stack-sep">·</span> GTK4 <span class="stack-sep">·</span> comrak <span class="stack-sep">·</span> <span class="status status--shipping">shipping · v0.6.1</span></p>
+<p class="codex-meta">Rust <span class="stack-sep">·</span> GTK4 <span class="stack-sep">·</span> comrak <span class="stack-sep">·</span> <span class="status status--shipping">shipping · v0.6.3</span></p>
 
 The Notational Velocity line is where "search becomes creation" comes from: one field, always focused, that finds the note you are looking for and, when nothing matches, becomes a new note titled with what you typed. Commonplace ports that line to Linux, with NV by Zachary Schneirov, nvALT by Brett Terpstra, and nvUltra's public surface as the behavioral targets, over a plain folder of text files: no database, no cloud, nothing to sync.
 
