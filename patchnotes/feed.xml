@@ -248,6 +248,24 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/Quire/1.5.9</id>
+    <title>Quire 1.5.9: Fixed (#13): `quire-cli` exits quietly when a downstream command closes its output pipe.</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/Quire/1.5.8</id>
+    <title>Quire 1.5.8: Fixed (#12): unit-engine functions such as `sqrt(-1)` now show &quot;result out of range&quot; when they produce infinity or NaN.</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/Quire/1.5.7</id>
+    <title>Quire 1.5.7: Updated vir-gtk from 1.4.3 to 1.5.0 (`d37ef6e`).</title>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-02/bindery-cli/1.6.0</id>
     <title>bindery-cli 1.6.0: The OPF-hygiene flags, an advisory accessibility lens, and a window into the diff</title>
     <updated>2026-12-02T00:00:00Z</updated>
@@ -286,24 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.5.3</id>
     <title>cquarry-plugins 0.5.3: Released 2026-12-02. Fixes issue #4 and adopts CalibreQuarry 3.98.1's mandatory `WriteGate.apply(..., backup_dir=...)` rail across all three plugins.</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/eff4ec839775</id>
-    <title>opends: Reference corrections</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/save-inspect/0.9.9</id>
-    <title>opends save-inspect 0.9.9: Document all 60 DS1 SAVE chunks using the executable's pointer and size tables.</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/xmi2mid/0.1.1</id>
-    <title>opends xmi2mid 0.1.1: Assign unique output names before converting a batch.</title>
     <updated>2026-12-02T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
