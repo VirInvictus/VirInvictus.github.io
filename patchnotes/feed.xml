@@ -6,7 +6,7 @@
   <updated>2026-12-05T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
-  <generator>annals 0.7.0</generator>
+  <generator>annals 0.8.0</generator>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-05/Carrel-calibre-web/0.6.50</id>
     <title>Carrel-calibre-web 0.6.50: The cquarry 1.32.0 CI pin</title>
@@ -16,6 +16,30 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-05/Hermitage/1.8.10</id>
     <title>Hermitage 1.8.10: cquarry 1.32.0 minimum for pip installs</title>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-05/annals/0.8.0</id>
+    <title>annals 0.8.0: Multi-log repositories and publish-commit exclusion: repositories with subdirectory release logs stay tracked, and automated publish commits stop churning commit totals on quiet days.</title>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-05/dragon-agents/1.8.0</id>
+    <title>dragon-agents 1.8.0: The marketplace loads ZCode from its own edition directory</title>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-05/dragon-agents/codex/0.3.0</id>
+    <title>dragon-agents codex 0.3.0: Route the complete 40-seat roster in Codex</title>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-05/dragon-agents/codex/0.2.0</id>
+    <title>dragon-agents codex 0.2.0: The Codex edition lives on main</title>
     <updated>2026-12-05T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -88,6 +112,12 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-04/cquarry-plugins/0.13.0</id>
     <title>cquarry-plugins 0.13.0: Released 2026-12-04.</title>
+    <updated>2026-12-04T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-04/dragon-agents/codex/0.1.0</id>
+    <title>dragon-agents codex 0.1.0: Native Codex research roles and routing</title>
     <updated>2026-12-04T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -266,45 +296,15 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/0.9.9</id>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/save-inspect/0.9.9</id>
     <title>opends save-inspect 0.9.9: Document all 60 DS1 SAVE chunks using the executable's pointer and size tables.</title>
     <updated>2026-12-02T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/0.1.1</id>
+    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/xmi2mid/0.1.1</id>
     <title>opends xmi2mid 0.1.1: Assign unique output names before converting a batch.</title>
     <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/0.1.2</id>
-    <title>opends opends 0.1.2: Make `opends find` match literal, case-sensitive substrings, including punctuation and backslashes.</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/opends/0.9.8</id>
-    <title>opends save-inspect 0.9.8: Preserve every previous save when edits share a modification timestamp.</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/raindrop-cli/0.7.1</id>
-    <title>raindrop-cli 0.7.1: CLI fixes for bulk operations and batch imports (issues #1 and #2).</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/CalibreQuarry/3.98.4</id>
-    <title>CalibreQuarry 3.98.4: The file-side verbs stop lying about failure: a failed merge keeps the duplicate, polish can no longer corrupt a library EPUB, flush re-syncs the sizes it invalidates, and the url rung refuses non-web schemes (issues #85, #86, #87)</title>
-    <updated>2026-12-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-01/CalibreQuarry/3.98.3</id>
-    <title>CalibreQuarry 3.98.3: The write rails tighten: a blank selector can no longer authorize a whole-library write, concurrent backups can no longer share a restore point, and the directory exporters can no longer write inside the library tree (issues #99, #96, #93)</title>
-    <updated>2026-12-01T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
