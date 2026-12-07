@@ -16,4 +16,4 @@ The market is a headless, tick-driven engine with no Discord in it at all: pure 
 
 v0.6.2 is the proof of concept, hardened for handoff: durable race-free trades, locked settlement sweeps, atomic migrations, and an own-review pass that ran four agents over the whole tree. v0.7.0 wired the engine to think out loud: a rotating ops log, a JSONL decision trace, and a last-session summary every exit path finalizes for the next startup to announce. v0.8.0 gave the CLI its front door: `--help` and `--version` answer before the token check, so a misconfigured bot reports itself instead of failing silently. Phases 4–7 (shorting, futures, the consent-gated gold bridge to the host economy, and the remaining hardening) come after it. Invariant property tests cover the brokerage math.
 
-<p class="codex-link"><a href="https://github.com/VirInvictus/whisker-street">github.com/VirInvictus/whisker-street →</a></p>
+<p class="codex-link">Private repository</p>
