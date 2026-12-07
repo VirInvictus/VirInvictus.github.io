@@ -51,6 +51,17 @@ The site is named *Vir Invictus*, *the unconquered*. I picked it a long time ago
 
 Native Linux desktop software sits at the centre, with games, KOReader companions, and small utilities at the edges. The [Annals]({{ '/patchnotes/' | relative_url }}) holds the release numbers and dates.
 
+### Selected work
+
+Six starting points for the engineering behind the collection:
+
+- [CalibreQuarry]({{ '/codex/calibrequarry/' | relative_url }}) — library-scale data auditing and safe database tooling.
+- [bindery-cli]({{ '/codex/bindery/' | relative_url }}) — EPUB repair with validation before replacement.
+- [OpenDS]({{ '/codex/opends/' | relative_url }}) — bytecode disassembly, binary formats, and reverse engineering.
+- [Framework]({{ '/codex/framework/' | relative_url }}) — native C document viewing across rendering backends.
+- [Conservatory]({{ '/codex/conservatory/' | relative_url }}) — Rust desktop audio, persistence, and playback integration.
+- [dragon-agents]({{ '/codex/dragon-agents/' | relative_url }}) — agent routing, bounded writes, and release review.
+
 ### Applications
 
 <div class="codex-grid">
@@ -162,7 +173,7 @@ Native Linux desktop software sits at the centre, with games, KOReader companion
 <div class="card-header">
 <span class="codex-num">No. 009</span>
 <h3><a href="{{ '/codex/hermitage/' | relative_url }}">Hermitage</a></h3>
-<p class="codex-meta">Python 3.13+ <span class="stack-sep">·</span> GTK4 <span class="stack-sep">·</span> <span class="status status--shipping">shipping</span></p>
+<p class="codex-meta">Python 3.14+ (pip) <span class="stack-sep">·</span> GTK4 <span class="stack-sep">·</span> <span class="status status--shipping">shipping</span></p>
 </div>
 <div class="codex-plate">
 <img src="{{ '/assets/img/hermitage-gallery.webp' | relative_url }}" alt="Hermitage's cover-art grid filtered to a virtual library, with the Wing sidebar open and the search bar showing the active expression" loading="lazy">
