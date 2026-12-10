@@ -3,10 +3,22 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-10T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.8.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/CalibreQuarry/4.1.1</id>
+    <title>CalibreQuarry 4.1.1: Refuse protected custom-column labels consistently across schema edits, single-book edits, set edits, and acquisition answers (#119).</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-07/Conservatory/0.10.2</id>
+    <title>Conservatory 0.10.2: enforce the scrobble duration floor</title>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-05/Carrel-calibre-web/0.6.50</id>
     <title>Carrel-calibre-web 0.6.50: The cquarry 1.32.0 CI pin</title>
@@ -292,18 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.6.0</id>
     <title>cquarry-plugins 0.6.0: Released 2026-12-02. Resolves issue #6 and the in-repo items of issue #5 (`extract_isbn` 0.3.0, `find_duplicates` 0.5.0, `quality_check` 0.6.0).</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.5.4</id>
-    <title>cquarry-plugins 0.5.4: Released 2026-12-02. Fixes issues #2 and #3 in `quality_check` (manifest 0.5.2).</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.5.3</id>
-    <title>cquarry-plugins 0.5.3: Released 2026-12-02. Fixes issue #4 and adopts CalibreQuarry 3.98.1's mandatory `WriteGate.apply(..., backup_dir=...)` rail across all three plugins.</title>
     <updated>2026-12-02T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
