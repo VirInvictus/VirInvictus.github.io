@@ -14,6 +14,30 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/2.0.0</id>
+    <title>cquarry 2.0.0: Make `rename_entity(..., restrict_to_book_ids=...)` update only the selected books when the scope is partial.</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.3</id>
+    <title>cquarry 1.34.3: Remove empty author directories after path repair and place or remove queued covers in the repaired directory.</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.2</id>
+    <title>cquarry 1.34.2: Validate trash entry IDs and format codes before resolving paths.</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.1</id>
+    <title>cquarry 1.34.1: Keep book files in place if a standalone removal fails to commit (#42).</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-07/Conservatory/0.10.2</id>
     <title>Conservatory 0.10.2: enforce the scrobble duration floor</title>
     <updated>2026-12-07T00:00:00Z</updated>
@@ -280,30 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-02/bindery-cli/1.6.0</id>
     <title>bindery-cli 1.6.0: The OPF-hygiene flags, an advisory accessibility lens, and a window into the diff</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/bindery-cli/1.5.0</id>
-    <title>bindery-cli 1.5.0: The resource graph sees the whole book, and a renamed id stops stranding its accessibility references</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/bindery-cli/1.4.0</id>
-    <title>bindery-cli 1.4.0: The sweep folds into the tool, the styling gets one surface, and the hot loops stop rescanning</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.7.0</id>
-    <title>cquarry-plugins 0.7.0: Released 2026-12-02. Resolves issues #7 and #9 (`extract_isbn` 0.4.0, `find_duplicates` 0.6.0, `quality_check` 0.7.0).</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/cquarry-plugins/0.6.0</id>
-    <title>cquarry-plugins 0.6.0: Released 2026-12-02. Resolves issue #6 and the in-repo items of issue #5 (`extract_isbn` 0.3.0, `find_duplicates` 0.5.0, `quality_check` 0.6.0).</title>
     <updated>2026-12-02T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
