@@ -15,25 +15,25 @@
   </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/2.0.0</id>
-    <title>cquarry 2.0.0: Make `rename_entity(..., restrict_to_book_ids=...)` update only the selected books when the scope is partial.</title>
+    <title>cquarry 2.0.0: Restrict entity renames to selected books</title>
     <updated>2026-12-10T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.3</id>
-    <title>cquarry 1.34.3: Remove empty author directories after path repair and place or remove queued covers in the repaired directory.</title>
+    <title>cquarry 1.34.3: Keep book paths and format writes consistent</title>
     <updated>2026-12-10T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.2</id>
-    <title>cquarry 1.34.2: Validate trash entry IDs and format codes before resolving paths.</title>
+    <title>cquarry 1.34.2: Harden trash restores and extra-file handling</title>
     <updated>2026-12-10T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.1</id>
-    <title>cquarry 1.34.1: Keep book files in place if a standalone removal fails to commit (#42).</title>
+    <title>cquarry 1.34.1: Protect book files and backups during failed writes</title>
     <updated>2026-12-10T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
