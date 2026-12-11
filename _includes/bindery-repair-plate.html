@@ -1,0 +1,28 @@
+<figure class="codex-exhibit" id="repair-proof" aria-labelledby="repair-proof-title">
+  <div class="codex-exhibit__header">
+    <div>
+      <p class="codex-exhibit__eyebrow">Plate I · Bindery</p>
+      <h2 id="repair-proof-title">One broken line</h2>
+    </div>
+    <p class="codex-exhibit__edition">Synthetic EPUB<br>Dry run</p>
+  </div>
+  <p class="codex-exhibit__legend">An unclosed line-break tag makes this page invalid XHTML.</p>
+  <div class="codex-exhibit__pair">
+    <section class="codex-exhibit__pane">
+      <h3>Original</h3>
+      <pre><code>&lt;p&gt;Field notes<mark>&lt;br&gt;</mark>Day one.&lt;/p&gt;</code></pre>
+    </section>
+    <section class="codex-exhibit__pane">
+      <h3>Proposed</h3>
+      <pre><code>&lt;p&gt;Field notes<mark>&lt;br/&gt;</mark>Day one.&lt;/p&gt;</code></pre>
+    </section>
+  </div>
+  <div class="codex-exhibit__result">
+    <p><strong>Bindery accepted the candidate.</strong> EPUBCheck found 1 fatal finding and 1 error before; none after.</p>
+    <p>Original unchanged. No repaired copy written.</p>
+  </div>
+  <figcaption>
+    Recorded with Bindery 1.9.5 and EPUBCheck 5.4.0 from
+    <code>bindery repair field-notes.epub --oracle epubcheck --diff</code>.
+  </figcaption>
+</figure>

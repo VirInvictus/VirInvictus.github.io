@@ -389,21 +389,21 @@ em {
   .codex-plate--pair { grid-template-columns: 1fr; }
 }
 
-/* One annotated artifact on the OpenDS project page. */
-.save-plate {
+/* Annotated artifacts on Codex project pages. */
+.codex-exhibit {
   margin: 2em 0;
   padding: clamp(0.75rem, 3vw, 1.5rem);
   border: 1px solid var(--surface2);
   border-top-color: var(--peach);
   background: var(--mantle);
 }
-.save-plate__header {
+.codex-exhibit__header {
   display: flex;
   justify-content: space-between;
   gap: 1rem;
   align-items: start;
 }
-.save-plate__header h2 {
+.codex-exhibit__header h2 {
   margin: 0.4rem 0 0;
   padding: 0;
   border: 0;
@@ -412,21 +412,21 @@ em {
   text-transform: none;
   letter-spacing: 0;
 }
-.save-plate__header h2::before { content: none; }
-.save-plate__eyebrow,
-.save-plate__edition {
+.codex-exhibit__header h2::before { content: none; }
+.codex-exhibit__eyebrow,
+.codex-exhibit__edition {
   margin: 0;
   color: var(--peach);
   font: 500 0.7rem / 1.4 var(--mono);
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
-.save-plate__edition {
+.codex-exhibit__edition {
   flex: none;
   text-align: right;
   color: var(--subtext1);
 }
-.save-plate__legend {
+.codex-exhibit__legend {
   margin: 0.9rem 0;
   color: var(--subtext1);
   font-size: 0.92rem;
@@ -481,7 +481,7 @@ em {
   line-height: 1.45;
   margin: 0.2rem 0 0;
 }
-.save-plate figcaption {
+.codex-exhibit figcaption {
   border-top: 1px solid var(--surface2);
   color: var(--subtext1);
   font-size: 0.88rem;
@@ -493,6 +493,65 @@ em {
 }
 @media (max-width: 350px) {
   .save-plate__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
+/* The same plate frame can hold a transcript, diff, or two views. */
+.codex-exhibit pre {
+  margin: 0.65rem 0;
+  padding: 0.65rem 0.75rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.codex-exhibit__pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin: 0.8rem 0;
+}
+.codex-exhibit__pane {
+  min-width: 0;
+  padding: 0.7rem 0.8rem;
+  border: 1px solid var(--surface2);
+  background: var(--crust);
+}
+.codex-exhibit__pane h3 {
+  color: var(--subtext1);
+  font: 500 0.72rem / 1.4 var(--mono);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin: 0 0 0.45rem;
+}
+.codex-exhibit__pane p { margin: 0.35rem 0; }
+.codex-exhibit__pane pre {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0.8rem;
+}
+.codex-exhibit__pane mark {
+  color: var(--yellow);
+  background: var(--surface1);
+}
+.codex-exhibit__result {
+  margin: 0.8rem 0;
+  padding: 0.6rem 0.75rem;
+  border-left: 2px solid var(--green);
+  background: var(--surface0);
+  font-size: 0.95rem;
+}
+.codex-exhibit__result p { margin: 0; }
+.codex-exhibit__dependency {
+  border-top: 1px solid var(--surface2);
+  margin: 0.45rem 0 0;
+  padding-top: 0.35rem;
+  color: var(--subtext1);
+  font-size: 0.88rem;
+}
+.codex-exhibit__dependency dt { color: var(--peach); }
+.codex-exhibit__dependency dd { margin: 0; }
+@media (max-width: 600px) {
+  .codex-exhibit__pair { grid-template-columns: 1fr; }
 }
 
 /* ────────────── Ornaments + dividers ────────────── */

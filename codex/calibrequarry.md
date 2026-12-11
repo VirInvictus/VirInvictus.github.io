@@ -19,6 +19,8 @@ cquarry --db "$HOME/Calibre Library" --health
 
 This reports library problems without editing the database or book files.
 
+{% include calibrequarry-health-plate.html %}
+
 <div class="codex-plate">
   <img src="{{ '/assets/img/calibrequarry-stats.webp' | relative_url }}" alt="CalibreQuarry's --stats output: hierarchical dot-taxonomy tag counts, series with book totals, publishers, languages, and recent additions" loading="lazy">
 </div>
