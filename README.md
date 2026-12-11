@@ -2,7 +2,8 @@
 layout: default
 image: /assets/img/og-card.png
 title: Vir Invictus
-description: Brandon LaRocque. Programmer, curator, former chef. Native Linux desktop work in Rust and C, local-first by default.
+seo_title: "Brandon LaRocque | Linux & Calibre Tools"
+description: "Brandon LaRocque builds Calibre library tools, EPUB repair software, and native Linux apps, and writes about reverse-engineering Dark Sun."
 permalink: /
 ---
 

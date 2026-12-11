@@ -2,11 +2,22 @@
 layout: codex
 image: /assets/img/og-card.png
 title: "bindery-cli"
-description: "A command-line surgeon for malformed EPUBs: deterministic fixes confirmed by epubcheck or epubveri, library sweeps in minutes through a persistent Java daemon, and atomic installs back into Calibre."
+seo_title: "Bindery CLI | Validate and Repair EPUBs"
+description: "Check EPUBs and preview repairs from the command line. Bindery validates proposed fixes before writing, with optional Calibre library integration."
 permalink: /codex/bindery/
 ---
 
 <p class="codex-meta">Python (tqdm, vir-tui) <span class="stack-sep">·</span> epubcheck (default), epubveri (optional) <span class="stack-sep">·</span> <span class="status status--shipping">shipping</span></p>
+
+## Start here
+
+[Install bindery-cli and EPUBCheck](https://github.com/VirInvictus/bindery-cli#install), then try one book:
+
+```sh
+bindery repair book.epub
+```
+
+With no output path, this previews what Bindery would repair and leaves the original EPUB untouched.
 
 <div class="codex-plate">
   <img src="{{ '/assets/img/bindery-cli-sweep.webp' | relative_url }}" alt="bindery-cli's dry-run library sweep: per-book epubcheck results above a summary table ending in 'no files written'" loading="lazy">

@@ -2,11 +2,22 @@
 layout: codex
 image: /assets/img/og-card.png
 title: "CalibreQuarry"
-description: "Calibre power-user tooling built on cquarry: catalogues, statistics, integrity audits, and installed intake tools and guarded curation commands."
+seo_title: "CalibreQuarry | Audit and Search a Calibre Library"
+description: "Search and audit a Calibre library from the terminal. Find missing covers, gaps in series, and metadata problems without changing the library."
 permalink: /codex/calibrequarry/
 ---
 
 <p class="codex-meta">Python <span class="stack-sep">·</span> cquarry <span class="stack-sep">·</span> vir-tui <span class="stack-sep">·</span> <span class="status">active</span></p>
+
+## Start here
+
+[Install CalibreQuarry](https://github.com/VirInvictus/CalibreQuarry#install), then replace the path with your Calibre library directory or its `metadata.db`:
+
+```sh
+cquarry --db "$HOME/Calibre Library" --health
+```
+
+This reports library problems without editing the database or book files.
 
 <div class="codex-plate">
   <img src="{{ '/assets/img/calibrequarry-stats.webp' | relative_url }}" alt="CalibreQuarry's --stats output: hierarchical dot-taxonomy tag counts, series with book totals, publishers, languages, and recent additions" loading="lazy">
