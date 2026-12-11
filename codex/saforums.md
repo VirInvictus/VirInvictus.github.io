@@ -10,8 +10,8 @@ permalink: /codex/saforums/
 
 Read the Something Awful Forums on an e-ink reader. A KOReader plugin built for the lurker's loop: log in once with persisted session cookies (or import a desktop browser's), browse the forum index and a bookmark shelf with unread counts, and continue any bookmarked thread at the first unseen post. Holding a bookmark marks the thread unread again. Posting stays in Awful on the phone by design; this is a reading client, and nothing it does clutters the reading history.
 
-Everything renders through KOReader's own widgets in the app: no HTML engine, no generated files, nothing to clean up. The look is a grayscale port of Awful.app's posts-view theme, translated for e-ink: bordered post cards, avatars cached per user, seen tinting where white means new, and the end-of-thread frog.
+KOReader’s own widgets render each post as a grayscale card, with unread counts and the end-of-thread frog. There’s no separate browser or generated file to manage.
 
-The site has no API, so the plugin screen-scrapes by contract. Endpoints, parameter names, and HTML structure are written down in `spec.md` as facts and covered by tests against synthetic fixtures, so no real forum content ever enters the repository. The scraper is read-only and polite: a session at human pace, threads marked read only when explicitly continued, and an honest User-Agent. Device-verified end to end on a Kindle Oasis and in the KOReader emulator. AGPL-3.0.
+The plugin reads the forum’s pages rather than using an API. Continuing a thread can mark posts read; it does not post replies. The README explains installation and the scraper tests use synthetic fixtures.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/saforums.koplugin">github.com/VirInvictus/saforums.koplugin →</a></p>

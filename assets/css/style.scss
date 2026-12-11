@@ -554,6 +554,40 @@ em {
   .codex-exhibit__pair { grid-template-columns: 1fr; }
 }
 
+/* E Ink illustration: deliberately monochrome, like the reader. */
+.sleep-banner-cover {
+  display: grid;
+  place-items: center;
+  min-height: 16rem;
+  margin: 0.8rem 0;
+  padding: 1.25rem;
+  background:
+    repeating-linear-gradient(120deg, transparent 0 37px, #f0f0f022 38px 39px),
+    linear-gradient(138deg, #363636 22%, #5b5b5b 55%, #242424 55%);
+}
+.sleep-banner-card {
+  width: min(100%, 20rem);
+  padding: clamp(0.75rem, 3vw, 1.25rem);
+  border-radius: 0.55rem;
+  background: #f4f2ed;
+  color: #222;
+  box-shadow: 6px 6px #141414;
+}
+.sleep-banner-card p { margin: 0.28rem 0; }
+.sleep-banner-card .sleep-banner-card__title {
+  font: 600 clamp(1.25rem, 5vw, 1.75rem) / 1.15 var(--serif);
+}
+.sleep-banner-card .sleep-banner-card__quote {
+  margin-top: 0.7rem;
+  padding-left: 0.55em;
+  border-left: 2px solid #565656;
+  font-style: italic;
+}
+.sleep-banner-card .sleep-banner-card__footer {
+  color: #444;
+  font-size: 0.8rem;
+}
+
 /* ────────────── Ornaments + dividers ────────────── */
 .ornament {
   text-align: center;

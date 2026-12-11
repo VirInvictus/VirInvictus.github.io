@@ -14,6 +14,6 @@ This library powers **[CalibreQuarry](/codex/calibrequarry/)** (CLI/TUI), **[Her
 
 Its recursive-descent parser covers exact and substring matches, Boolean logic, relative dates, custom columns, identifiers, and nested virtual libraries without starting Calibre. It doesn't evaluate Calibre template searches; dotted tag matching and regular expressions also have deliberate differences.
 
-The 1.24-1.26 parity program carried the write side to the same completeness: restore-from-trash verbs that rebuild rows from Calibre's own `.caltrash` sidecar OPFs, custom-column schema and metadata edits, a restricted tag browser, and the four shared helpers (ordered virtual-library names, tag rollups, `unpipe_author`, the canonical identifier table) that Hermitage and Carrel-calibre-web adopted in the same week, so every frontend inherits the same fixes at once.
+The write module can restore records from Calibre’s trash, edit metadata, and manage custom columns. The shared helpers also give the frontend apps the same view of identifiers, authors, tags, and virtual libraries. See the [API documentation](https://github.com/VirInvictus/cquarry#readme) before writing to a library.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/cquarry">github.com/VirInvictus/cquarry →</a></p>
