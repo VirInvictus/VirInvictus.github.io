@@ -375,6 +375,11 @@ em {
   border: 1px solid var(--surface1);
   border-radius: 4px;
 }
+.calibre-plate {
+  max-width: 21rem;
+  margin-inline: auto;
+}
+
 .codex-plate--pair {
   display: grid;
   grid-template-columns: 1fr 1fr;
