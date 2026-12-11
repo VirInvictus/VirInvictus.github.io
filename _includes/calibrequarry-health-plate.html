@@ -1,0 +1,21 @@
+<figure class="codex-exhibit" id="demo-library" aria-labelledby="demo-library-title">
+  <div class="codex-exhibit__header">
+    <div>
+      <p class="codex-exhibit__eyebrow">Plate I · CalibreQuarry</p>
+      <h2 id="demo-library-title">Find the missing volume</h2>
+    </div>
+    <p class="codex-exhibit__edition">Demo library<br>2 records</p>
+  </div>
+  <p class="codex-exhibit__legend">A fictional series with volume 1 and volume 3 in Calibre.</p>
+  <pre><code>cquarry --db ./Demo-Library --health
+<span>=== Library health (2 books) ===</span>
+<span>  series gaps          : 1</span></code></pre>
+  <div class="codex-exhibit__result">
+    <p><strong>The Lantern Cycle:</strong> missing series index 2.</p>
+  </div>
+  <figcaption>
+    Excerpt from a CalibreQuarry 4.1.6 run. The audit CSV identifies the series and missing index;
+    the health check leaves the source database unchanged.
+    <a href="https://github.com/VirInvictus/CalibreQuarry#get-started">Try a read-only check</a>.
+  </figcaption>
+</figure>

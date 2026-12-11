@@ -19,6 +19,8 @@ bindery repair book.epub
 
 With no output path, this previews what Bindery would repair and leaves the original EPUB untouched.
 
+{% include bindery-repair-plate.html %}
+
 <div class="codex-plate">
   <img src="{{ '/assets/img/bindery-cli-sweep.webp' | relative_url }}" alt="bindery-cli's dry-run library sweep: per-book epubcheck results above a summary table ending in 'no files written'" loading="lazy">
 </div>
