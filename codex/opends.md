@@ -2,6 +2,7 @@
 layout: codex
 image: /assets/img/og-card.png
 title: "opends"
+seo_title: "OpenDS | Dark Sun Reverse-Engineering Tools"
 description: "An open community toolkit and bugfix-patch project for SSI's Dark Sun CRPGs, Shattered Lands (1993) and Wake of the Ravager (1994)."
 permalink: /codex/opends/
 ---

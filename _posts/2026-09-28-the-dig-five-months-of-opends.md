@@ -3,6 +3,7 @@ layout: post
 image: /assets/img/og-card.png
 title: "The Dig: Five Months of OpenDS"
 date: 2026-09-28
+last_modified_at: 2026-12-11T12:37:51-05:00
 description: A five-month audit of the OpenDS toolkit, its two shipped darkfix patches, the fully mined game corpus, and the Godot spike that plays the opening of Shattered Lands.
 ---
 

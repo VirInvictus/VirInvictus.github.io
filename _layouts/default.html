@@ -16,7 +16,7 @@
     its <title>; description, canonical, og:*, twitter:*, and JSON-LD still
     come from the plugin.
   {%- endcomment -%}
-  <title>{% if page.title and page.title != site.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
+  <title>{% if page.seo_title %}{{ page.seo_title | escape }}{% elsif page.title and page.title != site.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   {% seo title=false %}
 
   {% if page.url == "/" %}
