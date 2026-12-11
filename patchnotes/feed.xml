@@ -8,6 +8,18 @@
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.8.0</generator>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/CalibreQuarry/4.1.6</id>
+    <title>CalibreQuarry 4.1.6: Require safer cquarry database and file writes</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/CalibreQuarry/4.1.5</id>
+    <title>CalibreQuarry 4.1.5: Preserve book files during reconciliation and stamping</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-10/CalibreQuarry/4.1.4</id>
     <title>CalibreQuarry 4.1.4: Fix CLI routing and database recovery</title>
     <updated>2026-12-10T00:00:00Z</updated>
@@ -52,6 +64,24 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.1</id>
     <title>cquarry 1.34.1: Protect book files and backups during failed writes</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry-plugins/0.14.2</id>
+    <title>cquarry-plugins 0.14.2: Preserve curated codes and fix page-count writes</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry-plugins/0.14.1</id>
+    <title>cquarry-plugins 0.14.1: Guard duplicate merges and MOBI repairs before writing</title>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry-plugins/0.14.0</id>
+    <title>cquarry-plugins 0.14.0: Require safer format writes and keep HTTP fixtures offline</title>
     <updated>2026-12-10T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -274,36 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.98.7</id>
     <title>CalibreQuarry 3.98.7: The silent surfaces speak: the TUI recovers from a corrupt saved database, --output works on the JSON modes, the fts JSON trailer moves to stderr, --export forwards --show-author-details, and plugin run's --apply can no longer clobber the top level (issues #92, #102, #95, #109)</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.98.6</id>
-    <title>CalibreQuarry 3.98.6: The companion scripts stop lying at six seams: piped authors read as display names, the screen cuts brackets before splitting, stamp_pdf accepts qpdf's warning exit, the duplicate-content scan fits in RAM, the 1988 Act is not a copyright year, and extensionless spine docs are content (issues #88, #89, #90, #94, #105, #110)</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.98.5</id>
-    <title>CalibreQuarry 3.98.5: The run path recovers instead of stranding: an interrupted phase 2 resumes from a journal, phase 3's answer file validates before it writes, and the bindery re-drive is scoped to the manifest's own files (issues #91, #98, #108)</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/Docket/1.1.5</id>
-    <title>Docket 1.1.5: New from Template opens the chosen template in an untitled window.</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/Docket/1.1.4</id>
-    <title>Docket 1.1.4: Autosave and Save As finish writing a replacement before committing it to disk.</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/Quire/1.5.9</id>
-    <title>Quire 1.5.9: Fixed (#13): `quire-cli` exits quietly when a downstream command closes its output pipe.</title>
     <updated>2026-12-02T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
