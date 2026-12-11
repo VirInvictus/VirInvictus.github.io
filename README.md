@@ -72,7 +72,7 @@ The site is named *Vir Invictus*, *the unconquered*. I picked it a long time ago
 
 [**OpenDS**]({{ '/codex/opends/' | relative_url }}) takes apart SSI's two *Dark Sun* games. The tools can read game assets, inspect saves, and disassemble and reassemble scripts without waiting for a replacement engine. [The Dig]({{ '/2026/09/28/the-dig-five-months-of-opends.html' | relative_url }}) is the story of the first five months.
 
-**From the Mac to Linux:** [Viaduct]({{ '/codex/viaduct/' | relative_url }}) for RSS, [Quire]({{ '/codex/quire/' | relative_url }}) for doing maths in a plain-text sheet, [Docket]({{ '/codex/docket/' | relative_url }}) for TaskPaper lists, and [Commonplace]({{ '/codex/commonplace/' | relative_url }}) for notes in a folder.
+**From the Mac to Linux:** [Viaduct]({{ '/codex/viaduct/' | relative_url }}) brings NetNewsWire to Linux. [Quire]({{ '/codex/quire/' | relative_url }}) takes after Soulver, [Docket]({{ '/codex/docket/' | relative_url }}) follows TaskPaper 3, and [Commonplace]({{ '/codex/commonplace/' | relative_url }}) draws on nvALT and nvUltra. [Atrium]({{ '/codex/atrium/' | relative_url }}) pairs the simplicity of Things with OmniFocus-style reviews and perspectives.
 
 **Music and bookmarks:** [lattice-music]({{ '/codex/lattice/' | relative_url }}) for checking tags and organising music files, [deadbeef-cui]({{ '/codex/deadbeef-cui/' | relative_url }}) for browsing music by genre, artist, and album in DeaDBeeF, and [raindrop-cli]({{ '/codex/raindrop-cli/' | relative_url }}) for bookmarks at the terminal.
 
