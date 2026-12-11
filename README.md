@@ -7,6 +7,7 @@ permalink: /
 ---
 
 <header class="masthead">
+  <span class="masthead__glint" aria-hidden="true"></span>
   <h1 class="masthead__title">VIR <span class="dot">·</span> INVICTVS</h1>
   <p class="masthead__exlibris">Ex libris Brandon LaRocque</p>
 </header>

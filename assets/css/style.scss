@@ -86,8 +86,24 @@ body {
   border-top: 0;
 }
 
+/* The bookplate uses local faces so its lettering never swaps mid-glint. */
+@font-face {
+  font-family: "Bookplate Serif";
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: optional;
+  src: url("../fonts/bookplate-serif.woff2") format("woff2");
+}
+@font-face {
+  font-family: "Bookplate Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: optional;
+  src: url("../fonts/bookplate-mono.woff2") format("woff2");
+}
+
 .masthead__title {
-  font-family: var(--serif);
+  font-family: "Bookplate Serif", Iowan Old Style, Palatino, Georgia, serif;
   font-weight: 600;
   color: var(--paper);
   font-size: 2.6rem;
@@ -102,12 +118,44 @@ body {
 }
 
 .masthead__exlibris {
-  font-family: var(--mono);
+  font-family: "Bookplate Mono", ui-monospace, monospace;
   font-size: 0.76rem;
   color: var(--subtext0);
   letter-spacing: 0.2em;
   text-transform: uppercase;
   margin: 0;
+}
+
+.masthead__glint { display: none; }
+@media (prefers-reduced-motion: no-preference) {
+  .masthead__glint {
+    display: block;
+    position: absolute;
+    top: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    overflow: hidden;
+    contain: paint;
+    pointer-events: none;
+  }
+  .masthead__glint::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -18%;
+    height: 100%;
+    width: 18%;
+    background: linear-gradient(90deg, transparent, var(--peach) 58%, transparent);
+    opacity: 0;
+    animation: masthead-glint 2.4s linear 180ms 1 both;
+  }
+  @keyframes masthead-glint {
+    0% { left: -18%; opacity: 0; }
+    14% { opacity: .86; }
+    86% { opacity: .86; }
+    100% { left: 100%; opacity: 0; }
+  }
 }
 
 /* ────────────── Sigils strip ────────────── */
