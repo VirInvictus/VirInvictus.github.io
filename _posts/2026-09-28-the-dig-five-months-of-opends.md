@@ -90,3 +90,28 @@ The true remainder is more interesting than the debt, because the boundary is cl
 <p class="ornament ornament--asterism">⁂</p>
 
 The audit's summary line, for the version of me who typed *and so we begin* in May: the tools are real, the games are open, two fixes shipped, the data is written down, and the engine you would not promise is now a question of evenings instead of mysteries. The name still says OpenDS and the spec still refuses to commit to it, and that remains correct. But spec section 12 set a condition for the engine becoming sensible rather than heroic: a working disassembler, a working assembler, a reader and writer in the language of choice, a region renderer, enough documented opcodes to read the bulk of the game's scripts. Every one of those exists. The condition is met; the only thing left to decide is whether the thing gets built, and that decision, like every one that mattered this whole project, is not the fleet's to make.
+
+<p class="ornament ornament--asterism">⁂</p>
+
+## Addendum: Notes from the other digs
+{: #december-2026-addendum}
+
+*December 11, 2026*
+
+I started taking *Shattered Lands* apart because I loved it as a kid and wanted to see how far I could get with Claude and a disassembler. I still love the game. I still think the interface is horrendous. In September I wrote about what one repository had managed to dig up. Since then people have started turning up with their own maps of the same ground, and in a few cases their maps were better than mine.
+
+### What shipped since September
+
+The [October mining release](https://github.com/VirInvictus/opends/releases/tag/mining-completion-2026-10-06) is the annotated map of the static work. It accounts for all 57 chunk types we found in the copies we examined, and it put sound extraction and adaptive-music conversion into the toolkit. November brought [an assembler that can move a piece of script without moving the code around it](https://github.com/VirInvictus/opends/releases/tag/gpl-asm-v0.10.0), [a tool for editing script text](https://github.com/VirInvictus/opends/releases/tag/gpl-text-v0.1.0), and [font extraction and editing](https://github.com/VirInvictus/opends/releases/tag/font-extract-v0.1.0). In December, [save-inspect](https://github.com/VirInvictus/opends/releases/tag/save-inspect-v0.9.9) got a corrected *Shattered Lands* save map and [xmi2mid](https://github.com/VirInvictus/opends/releases/tag/xmi2mid-v0.1.1) stopped clobbering same-named batch outputs.
+
+The [Shattered Lands patch beta](https://github.com/VirInvictus/opends/releases/tag/darkfix-ds1-v0.2.0-beta.4) includes fixes we couldn't express with same-length edits in September. The experimental fixes are still off by default [until we play through the affected scenes](https://github.com/VirInvictus/opends/issues/18). The [Wake of the Ravager patch](https://github.com/VirInvictus/opends/releases/tag/darkfix-ds2-v0.1.2) has the updated applier; I still don't have the mines elevator fix to announce.
+
+### Who else is digging
+
+- [Calvin Rodo's yuan-ti](https://github.com/CalvinRodo/yuan-ti) is an independent Godot/C# engine and toolkit. Calvin used fixes from OpenDS; we used his method for adding script code without shifting existing addresses. His work on Legcrusher's dialogue made it into our beta, with credit. [The exchange is public](https://github.com/VirInvictus/opends/issues/13).
+- [TimQuester's DarkSunTools](https://github.com/TimQuester/DarkSunTools) is a resource editor built around fan translation. His work gave us a second way to check packed dialogue, plus a start on fonts and text editing. [Tim also reports](https://github.com/VirInvictus/opends/issues/13#issuecomment-7587156934) that the Russian translations of both games are drafted and still being polished.
+- [Daaki85's Obsidian Edition](https://github.com/daaki85/darksun-obsidian-edition) is a mod, and [Dark Sun Recompiled](https://github.com/daaki85/darksun-recompiled) is a separate effort to run both games natively from a player's own files. Obsidian's bug notes reached me through Calvin. One sent me back to the original scripts to work out why the Trustee sometimes never finishes his rounds.
+- [Zenlor's engine](https://github.com/moolite/darksun) is an attempt to rebuild *Shattered Lands* and give it a new UI using the original art. In [the OpenDS thread](https://github.com/VirInvictus/opends/issues/49), Zenlor's map tests gave [Arkana's Shattered Lands Enhanced](https://github.com/Arkana-Mechanika-Studios/dark-sun-shattered-lands-enhanced) a chance to compare evidence from the original. Arkana's DOSBox-X captures suggest a better rule for choosing a region's palette. [We still need to check it on our side](https://github.com/VirInvictus/opends/issues/53). Arkana also found two things our sprite-packing round-trip missed: [bad span lengths](https://github.com/VirInvictus/opends/issues/51) and [lost transparency](https://github.com/VirInvictus/opends/issues/52).
+- The [Preserver Engine](https://github.com/VirInvictus/opends/issues/33), another C# reimplementation, sent us the map of all 60 *Shattered Lands* save chunks and corrected two of our assignments. I had the wrong thing written down; they had the running game.
+
+None of these projects needs to become OpenDS. A person translating a line of dialogue, a person replacing the UI, and a person trying to get a thirty-year-old save to load are going to notice different things. I want the notes and the tools to be useful to all three. Take what helps from [OpenDS](https://github.com/VirInvictus/opends), and if the game does something my notes say it can't, bring that back. That's the part I want to hear about.
