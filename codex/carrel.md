@@ -2,7 +2,7 @@
 layout: codex
 image: /assets/img/og-card.png
 title: "Carrel"
-description: "A carrel is a private desk in a library, and that is the whole design brief: no accounts, no sharing, no dashboard."
+description: "A private web reading room for one Calibre library, with Calibre search and virtual libraries."
 permalink: /codex/carrel/
 ---
 
@@ -10,13 +10,15 @@ permalink: /codex/carrel/
 
 A carrel is a private desk in a library, and that is the whole design brief: no accounts, no sharing, no dashboard. One reader, ten thousand books, and an interface that stays out of the book's way. Built on [calibre-web](https://github.com/janeczku/calibre-web), it has since become a different program.
 
-**There is no login.** Rather than strip out authentication and fight every future rebase, a thirty-line shim authenticates the owner on each request, so upstream's own route protections pass untouched: the 42 `@login_required_if_no_ano` decorators across ten modules need no edits, the 94 `admin.py` checks ride upstream's wrappers, and the credential routes simply answer 404. `metadata.db` is attached read-only at the connection level, so the web layer cannot write to the library even by accident.
+{% include carrel-library-plate.html %}
 
-**The search bar speaks Calibre.** Upstream has no expression grammar at all: it lowercases the term and hands it to FTS5 as a phrase, so `author:"King"` searched for that literal string and returned nothing. Carrel evaluates through **[cquarry](/codex/cquarry/)**'s stdlib port of Calibre's parser, and the numbers invert: 0 to 55 for that query, 0 to 1368 for `tags:Fic.Fantasy`, 0 to 244 for a custom column. Field prefixes, boolean logic, hierarchical tags and virtual-library references all behave as they do in Calibre.
+Carrel attaches Calibre’s database read-only. There is no sign-in prompt: this is for one reader on a trusted setup, not a public library server. See the [deployment notes](https://github.com/VirInvictus/Carrel-calibre-web#running-it) before exposing it beyond your own machine or network.
 
-**Wings** surface Calibre's virtual libraries as browse sections through that same engine, so the sidebar and a `vl:` search can never disagree. A **category browser** walks the library's dot taxonomy, synthesising the intermediate nodes because only leaves are assigned, and **Ctrl-K** fuzzy-jumps to any of 6,975 destinations, falling through to a search when what you typed is not one.
+**The search bar speaks Calibre.** Try `author:"King"` or a hierarchical tag like `tags:Fic.Fantasy`. Search uses [cquarry](/codex/cquarry/) for field names, Boolean queries and virtual libraries.
 
-The theme stopped being a theme. caliBlur is gone and the stylesheet is owned outright: ledger hairlines instead of cards, serif for prose and mono for every label and count. One measurement shaped the statistics surfaces more than any taste decision. Kanagawa fails as a categorical chart palette, measurably: the worst adjacent accent pair sits at ΔE 6.7 for normal vision, before colour blindness is considered. So magnitude rides a single sequential ramp and identity is carried by position and a label. The constraint pushed the design further toward the ledger idiom.
+**Wings** are Calibre’s virtual libraries, shown in the sidebar. Browse a nested category tree or press Ctrl+K to jump to a section. If nothing matches, the palette runs a search.
+
+The theme stopped being a theme. Carrel owns its stylesheet now: ledger hairlines instead of cards, serif for prose, mono for labels and counts. Charts use a single colour ramp for magnitude and labels for identity.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/Carrel">github.com/VirInvictus/Carrel →</a></p>
 <p class="codex-link"><a href="https://github.com/VirInvictus/Carrel-calibre-web">github.com/VirInvictus/Carrel-calibre-web →</a></p>
