@@ -389,6 +389,112 @@ em {
   .codex-plate--pair { grid-template-columns: 1fr; }
 }
 
+/* One annotated artifact on the OpenDS project page. */
+.save-plate {
+  margin: 2em 0;
+  padding: clamp(0.75rem, 3vw, 1.5rem);
+  border: 1px solid var(--surface2);
+  border-top-color: var(--peach);
+  background: var(--mantle);
+}
+.save-plate__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: start;
+}
+.save-plate__header h2 {
+  margin: 0.4rem 0 0;
+  padding: 0;
+  border: 0;
+  color: var(--paper);
+  font: 600 clamp(1.35rem, 3vw, 1.75rem) / 1.2 var(--serif);
+  text-transform: none;
+  letter-spacing: 0;
+}
+.save-plate__header h2::before { content: none; }
+.save-plate__eyebrow,
+.save-plate__edition {
+  margin: 0;
+  color: var(--peach);
+  font: 500 0.7rem / 1.4 var(--mono);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.save-plate__edition {
+  flex: none;
+  text-align: right;
+  color: var(--subtext1);
+}
+.save-plate__legend {
+  margin: 0.9rem 0;
+  color: var(--subtext1);
+  font-size: 0.92rem;
+}
+.save-plate__grid {
+  display: grid;
+  grid-template-columns: repeat(15, minmax(0, 1fr));
+  gap: 0.25rem;
+}
+.save-plate__grid > * {
+  display: grid;
+  min-height: 1.55rem;
+  place-items: center;
+  border: 1px solid var(--surface2);
+  color: var(--subtext1);
+  font: 500 0.72rem / 1 var(--mono);
+}
+.save-plate__grid a {
+  color: var(--yellow);
+  border-color: var(--peach);
+  background: var(--surface0);
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+.save-plate__grid a:hover,
+.save-plate__grid a:focus-visible {
+  color: var(--crust);
+  background: var(--yellow);
+}
+.save-plate__grid a:focus-visible {
+  outline: 2px solid var(--yellow);
+  outline-offset: 2px;
+}
+.save-plate__notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 1rem 0;
+}
+.save-plate__notes > div { border-top: 1px solid var(--surface2); padding-top: 0.5rem; }
+.save-plate__notes > div:target { border-top-color: var(--yellow); background: var(--surface0); }
+.save-plate__notes dt { color: var(--paper); font-weight: 600; }
+.save-plate__notes dt span {
+  display: block;
+  color: var(--peach);
+  font: 500 0.7rem / 1.4 var(--mono);
+  margin-bottom: 0.2rem;
+}
+.save-plate__notes dd {
+  color: var(--text);
+  font-size: 0.9rem;
+  line-height: 1.45;
+  margin: 0.2rem 0 0;
+}
+.save-plate figcaption {
+  border-top: 1px solid var(--surface2);
+  color: var(--subtext1);
+  font-size: 0.88rem;
+  padding-top: 0.7rem;
+}
+@media (max-width: 600px) {
+  .save-plate__grid { grid-template-columns: repeat(10, minmax(0, 1fr)); }
+  .save-plate__notes { grid-template-columns: 1fr; gap: 0.65rem; }
+}
+@media (max-width: 350px) {
+  .save-plate__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+}
+
 /* ────────────── Ornaments + dividers ────────────── */
 .ornament {
   text-align: center;

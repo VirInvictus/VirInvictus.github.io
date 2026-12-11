@@ -1,0 +1,48 @@
+<figure class="save-plate" id="save-map" aria-labelledby="save-map-title">
+  <div class="save-plate__header">
+    <div>
+      <p class="save-plate__eyebrow">Plate I · Shattered Lands</p>
+      <h2 id="save-map-title">Inside a Dark Sun save</h2>
+    </div>
+    <p class="save-plate__edition">GOG 1.10<br>DS1</p>
+  </div>
+
+  <p class="save-plate__legend">
+    <code>DARKRUN.GFF</code> contains 60 numbered <code>SAVE</code> chunks.
+    One cell per chunk, in order, regardless of size.
+  </p>
+
+  <div class="save-plate__grid" role="group" aria-label="Save map. Chunks 1, 7, and 8 link to notes.">
+    {% for chunk in (1..60) %}
+      {% if chunk < 10 %}{% assign chunk_number = chunk | prepend: '0' %}{% else %}{% assign chunk_number = chunk %}{% endif %}
+      {% case chunk %}
+        {% when 1 %}<a href="#save-chunk-1" aria-label="SAVE/1: actor draw records">{{ chunk_number }}</a>
+        {% when 7 %}<a href="#save-chunk-7" aria-label="SAVE/7: item pool">{{ chunk_number }}</a>
+        {% when 8 %}<a href="#save-chunk-8" aria-label="SAVE/8: indexed list">{{ chunk_number }}</a>
+        {% else %}<span aria-hidden="true">{{ chunk_number }}</span>
+      {% endcase %}
+    {% endfor %}
+  </div>
+
+  <dl class="save-plate__notes">
+    <div id="save-chunk-1">
+      <dt><span>SAVE/1</span> Actor draw records</dt>
+      <dd><b>10,240 bytes</b> · 320 records. Each draw record contains an index into <a href="#save-chunk-8">SAVE/8</a>.</dd>
+    </div>
+    <div id="save-chunk-7">
+      <dt><span>SAVE/7</span> Item pool</dt>
+      <dd><b>8,400 bytes</b> · 400 item records. In this game, the pool is separate from the list the actors reference.</dd>
+    </div>
+    <div id="save-chunk-8">
+      <dt><span>SAVE/8</span> Indexed list</dt>
+      <dd><b>Up to 10,000 bytes</b> · 8 bytes per entry. This is the list <a href="#save-chunk-1">SAVE/1</a> indexes.</dd>
+    </div>
+  </dl>
+
+  <figcaption>
+    Preserver Engine mapped the chunks and checked 1–22 against a running game.
+    OpenDS checked both executable tables and corrected the save inspector's annotations.
+    <a href="https://github.com/VirInvictus/opends/issues/33">Original report</a>
+    · <a href="https://github.com/VirInvictus/opends/blob/19befe4c65d92c1380c2eb1bc5c96e7c6028f1e6/docs/reference/file-formats.md#32-darkrungff-save-chunks">Full chunk map</a>
+  </figcaption>
+</figure>
