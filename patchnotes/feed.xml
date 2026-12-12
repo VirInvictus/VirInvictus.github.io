@@ -8,6 +8,18 @@
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.1.8</id>
+    <title>CalibreQuarry 4.1.8: Allow plugins to rename entities on selected books</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.1.7</id>
+    <title>CalibreQuarry 4.1.7: Make duplicate screening reliable on incomplete scans</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-12/Framework/1.0.5</id>
     <title>Framework 1.0.5: Harden DjVu, MOBI and PDF parsing</title>
     <updated>2026-12-12T00:00:00Z</updated>
@@ -22,6 +34,24 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-12/bindery-cli/1.9.8</id>
     <title>bindery-cli 1.9.8: Preserve audit counts and report remaining validation errors</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry/2.1.0</id>
+    <title>cquarry 2.1.0: Add mixed sorting, note attachments, and typed packaging</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry/2.0.6</id>
+    <title>cquarry 2.0.6: Consolidate snapshot and entity resolution</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry/2.0.5</id>
+    <title>cquarry 2.0.5: Reduce catalogue scan and search overhead</title>
     <updated>2026-12-12T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -46,6 +76,12 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry/2.0.1</id>
     <title>cquarry 2.0.1: Fix metadata writes and isolate terminal tests</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry-plugins/0.14.4</id>
+    <title>cquarry-plugins 0.14.4: Keep Quality Check normalization within selected books</title>
     <updated>2026-12-12T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -268,42 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-04/CalibreQuarry/4.1.0</id>
     <title>CalibreQuarry 4.1.0: Add gated book-path repair for plugins through `PlanGate.plan_update_path` and adopt `cquarry &gt;= 1.34.0` (issue #113).</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.9.0</id>
-    <title>bindery-cli 1.9.0: Observe uses the selected validator and compares findings between engines</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.8.0</id>
-    <title>bindery-cli 1.8.0: epubveri is an optional repair oracle</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.7.5</id>
-    <title>bindery-cli 1.7.5: The anchor census and archive writer use the same prepared document</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.7.4</id>
-    <title>bindery-cli 1.7.4: Overlapping repairs reuse source text reads</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.7.3</id>
-    <title>bindery-cli 1.7.3: Repair flag selection and acceptance share one inventory</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.7.2</id>
-    <title>bindery-cli 1.7.2: The CLI and Calibre plugin share the epubcheck comparison</title>
     <updated>2026-12-04T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
