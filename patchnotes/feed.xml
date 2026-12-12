@@ -3,10 +3,88 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-10T00:00:00Z</updated>
+  <updated>2026-12-11T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
-  <generator>annals 0.8.0</generator>
+  <generator>annals 0.9.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/Conservatory/0.10.8</id>
+    <title>Conservatory 0.10.8: make CLI previews read-only and restore playback parity</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/Conservatory/0.10.7</id>
+    <title>Conservatory 0.10.7: keep podcast downloads and chapters reliable</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/Conservatory/0.10.6</id>
+    <title>Conservatory 0.10.6: keep audiobook parts and sidecars together</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/Conservatory/0.10.5</id>
+    <title>Conservatory 0.10.5: fix queue replacement, ratings, and cover repaint</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/Conservatory/0.10.4</id>
+    <title>Conservatory 0.10.4: validate snapshots before restore</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/Conservatory/0.10.3</id>
+    <title>Conservatory 0.10.3: keep imports and undo consistent</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/annals/0.9.0</id>
+    <title>annals 0.9.0: Descriptive site metadata and release impressions</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/bindery-cli/1.9.6</id>
+    <title>bindery-cli 1.9.6: Preserve authored EPUB examples and infer manifest properties from markup</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/bindery-cli/1.9.5</id>
+    <title>bindery-cli 1.9.5: Document the shipped commands and audit findings</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/bindery-cli/1.9.4</id>
+    <title>bindery-cli 1.9.4: Keep references intact when renaming assets and cleaning markup</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/bindery-cli/1.9.3</id>
+    <title>bindery-cli 1.9.3: Preserve live navigation and page targets during cleanup</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/bindery-cli/1.9.2</id>
+    <title>bindery-cli 1.9.2: Keep XML comments and multiline attributes out of repair decisions</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/bindery-cli/1.9.1</id>
+    <title>bindery-cli 1.9.1: Warn before lossy library writes and handle report errors cleanly</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-10/CalibreQuarry/4.1.6</id>
     <title>CalibreQuarry 4.1.6: Require safer cquarry database and file writes</title>
@@ -227,84 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-12-03/Commonplace/0.6.3</id>
     <title>Commonplace 0.6.3: Serialize overlapping CLI appends on Linux before reading the note.</title>
     <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/Commonplace/0.6.2</id>
-    <title>Commonplace 0.6.2: Reject missing option values before a following long flag.</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry/1.33.1</id>
-    <title>cquarry 1.33.1: Fix database discovery when the settings file cannot be written (#37).</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry/1.33.0</id>
-    <title>cquarry 1.33.0: Add `WritableCalibreDB.replace_format_file` for the CalibreQuarry plugin migration.</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.12.0</id>
-    <title>cquarry-plugins 0.12.0: Released 2026-12-03. Completes issue #8 with Manage Series.</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.11.0</id>
-    <title>cquarry-plugins 0.11.0: Released 2026-12-03. Ships Modify EPUB for issue #8.</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.10.0</id>
-    <title>cquarry-plugins 0.10.0: Released 2026-12-03. Ships Count Pages for issue #8.</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.9.0</id>
-    <title>cquarry-plugins 0.9.0: Released 2026-12-03. Completes the optional script migration in issue #1.</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/cquarry-plugins/0.8.0</id>
-    <title>cquarry-plugins 0.8.0: Released 2026-12-03. Ships the read-only curation tools from issue #1.</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.102.0</id>
-    <title>CalibreQuarry 3.102.0: `calibredb` parity deepening over `cquarry &gt;= 1.32.0` (issue #104)</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.101.0</id>
-    <title>CalibreQuarry 3.101.0: Architectural refactoring and plugin API v4 ergonomics (issue #103)</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.100.0</id>
-    <title>CalibreQuarry 3.100.0: Full `vir-tui &gt;= 2.6.0` adoption and large-library optimizations (issue #100)</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.99.0</id>
-    <title>CalibreQuarry 3.99.0: Dependency floors: cquarry &gt;= 1.32.0 and bindery &gt;= 1.3.2 (issues #111, #112)</title>
-    <updated>2026-12-02T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-02/CalibreQuarry/3.98.7</id>
-    <title>CalibreQuarry 3.98.7: The silent surfaces speak: the TUI recovers from a corrupt saved database, --output works on the JSON modes, the fts JSON trailer moves to stderr, --export forwards --show-author-details, and plugin run's --apply can no longer clobber the top level (issues #92, #102, #95, #109)</title>
-    <updated>2026-12-02T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
