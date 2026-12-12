@@ -3,10 +3,64 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-11T00:00:00Z</updated>
+  <updated>2026-12-12T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/Framework/1.0.5</id>
+    <title>Framework 1.0.5: Harden DjVu, MOBI and PDF parsing</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/Framework/1.0.4</id>
+    <title>Framework 1.0.4: Make rendering and search teardown safe</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/bindery-cli/1.9.8</id>
+    <title>bindery-cli 1.9.8: Preserve audit counts and report remaining validation errors</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry/2.0.4</id>
+    <title>cquarry 2.0.4: Bring the library docs and roadmap up to date</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry/2.0.3</id>
+    <title>cquarry 2.0.3: Correct search and metadata edge cases</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry/2.0.2</id>
+    <title>cquarry 2.0.2: Repair annotation indexes and library reads</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry/2.0.1</id>
+    <title>cquarry 2.0.1: Fix metadata writes and isolate terminal tests</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/cquarry-plugins/0.14.3</id>
+    <title>cquarry-plugins 0.14.3: Fix Manage Series numbering and title sorting</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/lattice-music/6.8.2</id>
+    <title>lattice-music 6.8.2: Make retag previews and write results agree</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-11/Conservatory/0.10.8</id>
     <title>Conservatory 0.10.8: make CLI previews read-only and restore playback parity</title>
@@ -46,6 +100,12 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-11/annals/0.9.0</id>
     <title>annals 0.9.0: Descriptive site metadata and release impressions</title>
+    <updated>2026-12-11T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-11/bindery-cli/1.9.7</id>
+    <title>bindery-cli 1.9.7: Preserve EPUB reading order and alternate renditions</title>
     <updated>2026-12-11T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -245,66 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.7.2</id>
     <title>bindery-cli 1.7.2: The CLI and Calibre plugin share the epubcheck comparison</title>
     <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.7.1</id>
-    <title>bindery-cli 1.7.1: Repair reports share their fields and EPUB tests share their fixtures</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.7.0</id>
-    <title>bindery-cli 1.7.0: Fast sweeps can compare epubcheck with epubveri</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/bindery-cli/1.6.1</id>
-    <title>bindery-cli 1.6.1: Placeholder titles stay quiet and mislabeled images get their extensions back</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/cquarry/1.34.0</id>
-    <title>cquarry 1.34.0: Add `WritableCalibreDB.update_path(book_id)` for repairing a book's catalogued directory and format names from its current metadata (CalibreQuarry #113).</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/cquarry-plugins/0.13.0</id>
-    <title>cquarry-plugins 0.13.0: Released 2026-12-04.</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-04/dragon-agents/codex/0.1.0</id>
-    <title>dragon-agents codex 0.1.0: Native Codex research roles and routing</title>
-    <updated>2026-12-04T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/CalibreQuarry/4.0.0</id>
-    <title>CalibreQuarry 4.0.0: Installed intake commands (#101)</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/CalibreQuarry/3.103.1</id>
-    <title>CalibreQuarry 3.103.1: Reconcile EPUBs whose container uses single quotes for the rootfile path or whose OPF uses a namespace prefix on its metadata element (#114).</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/CalibreQuarry/3.103.0</id>
-    <title>CalibreQuarry 3.103.0: Host APIs for cquarry-plugins issues #1 and #8</title>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-03/Commonplace/0.6.3</id>
-    <title>Commonplace 0.6.3: Serialize overlapping CLI appends on Linux before reading the note.</title>
-    <updated>2026-12-03T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
