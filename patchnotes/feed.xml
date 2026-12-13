@@ -3,10 +3,34 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-12T00:00:00Z</updated>
+  <updated>2026-12-13T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/CalibreQuarry/4.4.1</id>
+    <title>CalibreQuarry 4.4.1: Skip malformed JPEG dimensions in cover audits</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/CalibreQuarry/4.4.0</id>
+    <title>CalibreQuarry 4.4.0: Normalize EPUBs in one pass and find back-matter ISBNs</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry/2.1.1</id>
+    <title>cquarry 2.1.1: Keep JPEG cover dimensions within the first image</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.14.5</id>
+    <title>cquarry-plugins 0.14.5: Fix plugin fixtures and verify search compatibility</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.3.0</id>
     <title>CalibreQuarry 4.3.0: Allow repeatable set edits and expose plugin arguments</title>
@@ -281,30 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.1</id>
     <title>cquarry 1.34.1: Protect book files and backups during failed writes</title>
     <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry-plugins/0.14.2</id>
-    <title>cquarry-plugins 0.14.2: Preserve curated codes and fix page-count writes</title>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry-plugins/0.14.1</id>
-    <title>cquarry-plugins 0.14.1: Guard duplicate merges and MOBI repairs before writing</title>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry-plugins/0.14.0</id>
-    <title>cquarry-plugins 0.14.0: Require safer format writes and keep HTTP fixtures offline</title>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-07/Conservatory/0.10.2</id>
-    <title>Conservatory 0.10.2: enforce the scrobble duration floor</title>
-    <updated>2026-12-07T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
