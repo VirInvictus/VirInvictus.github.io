@@ -8,6 +8,12 @@
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.3.0</id>
+    <title>CalibreQuarry 4.3.0: Allow repeatable set edits and expose plugin arguments</title>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.2.5</id>
     <title>CalibreQuarry 4.2.5: Fix interactive reports and headless command recovery</title>
     <updated>2026-12-12T00:00:00Z</updated>
@@ -299,12 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-12-07/Conservatory/0.10.2</id>
     <title>Conservatory 0.10.2: enforce the scrobble duration floor</title>
     <updated>2026-12-07T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-05/Carrel-calibre-web/0.6.50</id>
-    <title>Carrel-calibre-web 0.6.50: The cquarry 1.32.0 CI pin</title>
-    <updated>2026-12-05T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
