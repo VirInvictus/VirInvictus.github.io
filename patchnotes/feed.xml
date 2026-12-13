@@ -26,6 +26,42 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.16.1</id>
+    <title>cquarry-plugins 0.16.1: Batch plugin scans and remove unused code</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.16.0</id>
+    <title>cquarry-plugins 0.16.0: Add curation JSON and suggest duplicate keepers</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.15.0</id>
+    <title>cquarry-plugins 0.15.0: Normalize custom series and recognize equivalent ISBNs</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.14.8</id>
+    <title>cquarry-plugins 0.14.8: Report Modify EPUB failures and keep JSON clean</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.14.7</id>
+    <title>cquarry-plugins 0.14.7: Correct author and curation audit reports</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.14.6</id>
+    <title>cquarry-plugins 0.14.6: Keep EPUB scans running through damaged files</title>
+    <updated>2026-12-13T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.14.5</id>
     <title>cquarry-plugins 0.14.5: Fix plugin fixtures and verify search compatibility</title>
     <updated>2026-12-13T00:00:00Z</updated>
@@ -268,42 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-10/CalibreQuarry/4.1.3</id>
     <title>CalibreQuarry 4.1.3: Protect acquisition repairs and provenance stamping</title>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-10/CalibreQuarry/4.1.2</id>
-    <title>CalibreQuarry 4.1.2: Harden plugin planning and source handling</title>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-10/CalibreQuarry/4.1.1</id>
-    <title>CalibreQuarry 4.1.1: Enforce write and plugin guards</title>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/2.0.0</id>
-    <title>cquarry 2.0.0: Restrict entity renames to selected books</title>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.3</id>
-    <title>cquarry 1.34.3: Keep book paths and format writes consistent</title>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.2</id>
-    <title>cquarry 1.34.2: Harden trash restores and extra-file handling</title>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-10/cquarry/1.34.1</id>
-    <title>cquarry 1.34.1: Protect book files and backups during failed writes</title>
     <updated>2026-12-10T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
