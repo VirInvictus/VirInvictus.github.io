@@ -8,6 +8,54 @@
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.4.9</id>
+    <title>CalibreQuarry 4.4.9: Keep intake checks and metadata writes reliable</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.4.8</id>
+    <title>CalibreQuarry 4.4.8: Scope acquisition scans and resume committed imports</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.4.7</id>
+    <title>CalibreQuarry 4.4.7: Keep plugin manifests and write checks reliable</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.4.6</id>
+    <title>CalibreQuarry 4.4.6: Guard empty reports and terminal command errors</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.4.5</id>
+    <title>CalibreQuarry 4.4.5: Keep plugin verification and updates consistent</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.4.4</id>
+    <title>CalibreQuarry 4.4.4: Preserve EPUB metadata during normalization</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.4.3</id>
+    <title>CalibreQuarry 4.4.3: Guard Calibre command arguments and library destinations</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/cquarry/2.9.1</id>
+    <title>cquarry 2.9.1: Keep annotation reads and disk checks compatible with scoped catalogues</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-16/cquarry/2.9.0</id>
     <title>cquarry 2.9.0: Preview batch writes with structured change plans</title>
     <updated>2026-12-16T00:00:00Z</updated>
@@ -256,54 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.15.0</id>
     <title>cquarry-plugins 0.15.0: Normalize custom series and recognize equivalent ISBNs</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.14.8</id>
-    <title>cquarry-plugins 0.14.8: Report Modify EPUB failures and keep JSON clean</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.14.7</id>
-    <title>cquarry-plugins 0.14.7: Correct author and curation audit reports</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.14.6</id>
-    <title>cquarry-plugins 0.14.6: Keep EPUB scans running through damaged files</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.14.5</id>
-    <title>cquarry-plugins 0.14.5: Fix plugin fixtures and verify search compatibility</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/lattice-music/6.8.7</id>
-    <title>lattice-music 6.8.7: Keep write failures local to each track</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/lattice-music/6.8.6</id>
-    <title>lattice-music 6.8.6: Confirm artwork writes before fetching covers</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/lattice-music/6.8.5</id>
-    <title>lattice-music 6.8.5: Preserve compilation tags during cleanup</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/lattice-music/6.8.4</id>
-    <title>lattice-music 6.8.4: Protect filed ratings during import</title>
     <updated>2026-12-13T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
