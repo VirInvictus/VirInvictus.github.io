@@ -3,10 +3,46 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-16T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/cquarry/2.9.0</id>
+    <title>cquarry 2.9.0: Preview batch writes with structured change plans</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/cquarry/2.8.0</id>
+    <title>cquarry 2.8.0: Add native library creation, recovery, and diagnostics</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/cquarry/2.7.0</id>
+    <title>cquarry 2.7.0: Add OPF round-trips, metadata backup, and safe export</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/cquarry/2.6.0</id>
+    <title>cquarry 2.6.0: Add annotation collection import, search, and export</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/cquarry/2.5.0</id>
+    <title>cquarry 2.5.0: Extend scoped item edits to custom columns</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/cquarry/2.4.0</id>
+    <title>cquarry 2.4.0: Add atomic format imports and expand book creation</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-15/CalibreQuarry/4.4.2</id>
     <title>CalibreQuarry 4.4.2: Report empty plugin updates and keep PDF page counts</title>
@@ -269,42 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-12-13/lattice-music/6.8.4</id>
     <title>lattice-music 6.8.4: Protect filed ratings during import</title>
     <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/lattice-music/6.8.3</id>
-    <title>lattice-music 6.8.3: Keep CLI arguments out of Python execution</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.3.0</id>
-    <title>CalibreQuarry 4.3.0: Allow repeatable set edits and expose plugin arguments</title>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.2.5</id>
-    <title>CalibreQuarry 4.2.5: Fix interactive reports and headless command recovery</title>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.2.4</id>
-    <title>CalibreQuarry 4.2.4: Handle plugin failures and clean up verification files</title>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.2.3</id>
-    <title>CalibreQuarry 4.2.3: Handle EPUB package variants and intake file arguments</title>
-    <updated>2026-12-12T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-12/CalibreQuarry/4.2.2</id>
-    <title>CalibreQuarry 4.2.2: Fix scoped reads, empty exports, and audit reports</title>
-    <updated>2026-12-12T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
