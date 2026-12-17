@@ -3,10 +3,52 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-16T00:00:00Z</updated>
+  <updated>2026-12-17T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-17/CalibreQuarry/4.9.0</id>
+    <title>CalibreQuarry 4.9.0: Expand library browsing and file recovery</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-17/CalibreQuarry/4.8.0</id>
+    <title>CalibreQuarry 4.8.0: Use native library maintenance and exports</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.7.0</id>
+    <title>CalibreQuarry 4.7.0: Pick books in the terminal and page reports</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.6.0</id>
+    <title>CalibreQuarry 4.6.0: Make validation and health findings actionable</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.5.1</id>
+    <title>CalibreQuarry 4.5.1: Batch library reads and consolidate intake helpers</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.5.0</id>
+    <title>CalibreQuarry 4.5.0: Compile searches early and add audit duplicate rules</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.4.10</id>
+    <title>CalibreQuarry 4.4.10: Refresh the intake and maintenance documentation</title>
+    <updated>2026-12-16T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-16/CalibreQuarry/4.4.9</id>
     <title>CalibreQuarry 4.4.9: Keep intake checks and metadata writes reliable</title>
@@ -262,48 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-13/bindery-cli/1.9.11</id>
     <title>bindery-cli 1.9.11: Keep validator counts accurate and clean up failed runs</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/bindery-cli/1.9.10</id>
-    <title>bindery-cli 1.9.10: Report accessibility findings and preserve audit exit codes</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/bindery-cli/1.9.9</id>
-    <title>bindery-cli 1.9.9: Strengthen compatibility checks and refresh the Calibre lock</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry/2.1.1</id>
-    <title>cquarry 2.1.1: Keep JPEG cover dimensions within the first image</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.16.2</id>
-    <title>cquarry-plugins 0.16.2: Skip malformed JPEG dimensions in plugin cover checks</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.16.1</id>
-    <title>cquarry-plugins 0.16.1: Batch plugin scans and remove unused code</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.16.0</id>
-    <title>cquarry-plugins 0.16.0: Add curation JSON and suggest duplicate keepers</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/cquarry-plugins/0.15.0</id>
-    <title>cquarry-plugins 0.15.0: Normalize custom series and recognize equivalent ISBNs</title>
     <updated>2026-12-13T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
