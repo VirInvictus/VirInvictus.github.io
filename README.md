@@ -55,6 +55,8 @@ The site is named *Vir Invictus*, *the unconquered*. I picked it a long time ago
 
 ### Tools for a Calibre library
 
+[Which Calibre tool do I need?]({{ '/calibre-tools/' | relative_url }})
+
 [CalibreQuarry]({{ '/codex/calibrequarry/' | relative_url }}) is where I start when I want to know what needs attention in my library. Check for missing covers or gaps in a series, search the catalogue, and review new books before importing them. Reports don't change the library.
 
 - [bindery-cli]({{ '/codex/bindery/' | relative_url }}): check EPUBs and validate proposed repairs before replacing files.

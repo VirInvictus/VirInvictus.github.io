@@ -14,6 +14,8 @@ The projects are grouped by what they're for. Follow a project for screenshots, 
 
 ## Books & Calibre
 
+[Which Calibre tool do I need?]({{ '/calibre-tools/' | relative_url }})
+
 - [CalibreQuarry]({{ '/codex/calibrequarry/' | relative_url }}) — Search, audit, and curate a Calibre library from the terminal.
 - [bindery-cli]({{ '/codex/bindery/' | relative_url }}) — Validate and repair EPUBs.
 - [Carrel]({{ '/codex/carrel/' | relative_url }}) — A web reading room for one person's Calibre library.

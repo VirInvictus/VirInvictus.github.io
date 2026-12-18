@@ -31,6 +31,8 @@ This reports library problems without editing the database or book files.
 
 Find books without covers or ratings, gaps in series, and possible duplicates. Build an author catalogue, compare virtual libraries, or export results to CSV or JSON. The PyPI package is called `calibrequarry`; it installs the `cquarry` command.
 
+[Audit a Calibre virtual library from the command line](/guides/audit-calibre-virtual-library/).
+
 ## When you want to make changes
 
 Reports are read-only. Single-book edits can write immediately; bulk and schema edits preview by default. Reconciliation compares the catalogue with the metadata inside the book files and can write the catalogue values back. The [maintenance guide](https://github.com/VirInvictus/CalibreQuarry/blob/main/docs/library-maintenance.md) covers the edit and intake workflows.
