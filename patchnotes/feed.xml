@@ -32,6 +32,12 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-17/dragon-agents/1.8.2</id>
+    <title>dragon-agents 1.8.2: Catalog path updated in the four ownership-aware charters</title>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-17/dragon-agents/1.8.1</id>
     <title>dragon-agents 1.8.1: Route music-archivist to Conservatory's database workflows</title>
     <updated>2026-12-17T00:00:00Z</updated>
@@ -298,12 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-13/bindery-cli/1.13.0</id>
     <title>bindery-cli 1.13.0: Normalize EPUB encodings and ZIP compression</title>
-    <updated>2026-12-13T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-13/bindery-cli/1.12.0</id>
-    <title>bindery-cli 1.12.0: Repair package identifiers and remove unused package self-references</title>
     <updated>2026-12-13T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
