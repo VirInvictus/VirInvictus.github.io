@@ -21,7 +21,7 @@ The projects are grouped by what they're for. Follow a project for screenshots, 
 - [Carrel]({{ '/codex/carrel/' | relative_url }}) — A web reading room for one person's Calibre library.
 - [Hermitage]({{ '/codex/hermitage/' | relative_url }}) — Browse a Calibre library in a native Linux cover gallery.
 - [cquarry]({{ '/codex/cquarry/' | relative_url }}) — Read and search Calibre libraries from Python, with opt-in writes.
-- [cquarry-plugins](https://github.com/VirInvictus/cquarry-plugins) — ISBN extraction, duplicate finding, and quality checks for CalibreQuarry.
+- [CalibreQuarry plugins]({{ '/codex/cquarry-plugins/' | relative_url }}) — ISBN extraction, duplicate finding, and quality checks for CalibreQuarry.
 
 ## Desktop & everyday tools
 

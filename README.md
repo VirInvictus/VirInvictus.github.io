@@ -63,7 +63,7 @@ The site is named *Vir Invictus*, *the unconquered*. I picked it a long time ago
 - [Carrel]({{ '/codex/carrel/' | relative_url }}): browse and read a Calibre library in a browser, with the catalogue opened read-only. [Source and setup](https://github.com/VirInvictus/Carrel-calibre-web).
 - [cquarry]({{ '/codex/cquarry/' | relative_url }}): the Python library underneath, for reading and searching Calibre catalogues with writes kept separate.
 
-[CalibreQuarry plugins](https://github.com/VirInvictus/cquarry-plugins) add ISBN extraction, duplicate detection, and quality checks. [Hermitage]({{ '/codex/hermitage/' | relative_url }}) is the desktop option if you'd rather browse your covers than use the terminal.
+[CalibreQuarry plugins]({{ '/codex/cquarry-plugins/' | relative_url }}) add ISBN extraction, duplicate detection, and quality checks. [Hermitage]({{ '/codex/hermitage/' | relative_url }}) is the desktop option if you'd rather browse your covers than use the terminal.
 
 <figure class="codex-plate calibre-plate">
   <a href="{{ '/assets/img/calibrequarry-stats.webp' | relative_url }}"><img src="{{ '/assets/img/calibrequarry-stats.webp' | relative_url }}" width="1010" height="1105" alt="Full-size CalibreQuarry screenshot: library statistics grouped by tag, series, publisher, and language" loading="lazy"></a>
