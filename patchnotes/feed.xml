@@ -3,10 +3,40 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-18T00:00:00Z</updated>
+  <updated>2026-12-19T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry/2.16.0</id>
+    <title>cquarry 2.16.0: Public book-directory reader on the write handle</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-19/dragon-agents/1.9.3</id>
+    <title>dragon-agents 1.9.3: Research appendix refreshed against December state; vendored herald skill invocation-locked</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/image-extract/0.5.3</id>
+    <title>opends image-extract 0.5.3: Leave index-0 runs uncovered by emitted spans so they render transparent, matching the original engine's rule that pixels no span touches stay background while index 0 inside a span is an ordinary solid colour (transparency semantics per the Arkana-Mechanika-Studios sprite report).</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/image-extract/0.5.2</id>
+    <title>opends image-extract 0.5.2: Write the DS1 RLE span header's decoded pixel count (byte 2 of each span header, previously zero) and split spans before they exceed 255 decoded pixels as well as 255 encoded bytes, so the one-byte count always fits.</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.20.1</id>
+    <title>CalibreQuarry 4.20.1: Same-day preemption notes survive the staging move</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.20.0</id>
     <title>CalibreQuarry 4.20.0: Entity scoping, custom-column entity kinds, and the slice-E leftovers (issue #186 slice E</title>
@@ -182,6 +212,12 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-18/bindery-cli/1.22.0</id>
+    <title>bindery-cli 1.22.0: Record occurrence counts beside the oracle's aggregated counts</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-18/bindery-cli/1.21.2</id>
     <title>bindery-cli 1.21.2: Install through cquarry's transactional format APIs</title>
     <updated>2026-12-18T00:00:00Z</updated>
@@ -202,6 +238,12 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-18/bindery-cli/1.20.1</id>
     <title>bindery-cli 1.20.1: Preflight the format-stem guard before placing the file</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-18/cquarry/2.15.0</id>
+    <title>cquarry 2.15.0: Opt-in notes sidecar writer through Calibre's own notes API</title>
     <updated>2026-12-18T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -242,6 +284,12 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-18/dragon-agents/1.9.2</id>
+    <title>dragon-agents 1.9.2: issue-census Rung 0 classifies metadata-only movement; SemVer rule counts from tag time</title>
+    <updated>2026-12-18T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-18/dragon-agents/1.9.1</id>
     <title>dragon-agents 1.9.1: claw executes dispatch-recorded pre-authorization classes</title>
     <updated>2026-12-18T00:00:00Z</updated>
@@ -256,54 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-18/dragon-agents/1.8.3</id>
     <title>dragon-agents 1.8.3: Charter-hardening wave from the debug filings</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/lattice-music/6.12.0</id>
-    <title>lattice-music 6.12.0: Drop vestigial mutagen guards and dead health parameter</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/lattice-music/faec1111463a</id>
-    <title>lattice-music: no version bump: the docs sweep</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/lattice-music/6.11.0</id>
-    <title>lattice-music 6.11.0: Extend the rule grammar, mirror export, lyrics resilience, and cover sourcing</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/lattice-music/6.10.0</id>
-    <title>lattice-music 6.10.0: Harden config, health, and resume handling</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/lattice-music/6.9.0</id>
-    <title>lattice-music 6.9.0: Route write-run output through shared helpers</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/lattice-music/6.8.10</id>
-    <title>lattice-music 6.8.10: Correct integrity, audit, and parser edge behavior</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/lattice-music/6.8.9</id>
-    <title>lattice-music 6.8.9: Fix TUI dispatch crashes and CLI startup gaps</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/lattice-music/6.8.8</id>
-    <title>lattice-music 6.8.8: Make the test suite safe to run anywhere</title>
     <updated>2026-12-18T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
