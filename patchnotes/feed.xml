@@ -8,6 +8,30 @@
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/CalibreQuarry/4.23.0</id>
+    <title>CalibreQuarry 4.23.0: cquarry 2.18 adoption</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/CalibreQuarry/4.22.1</id>
+    <title>CalibreQuarry 4.22.1: The audit fix wave</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/Viaduct/4.6.0</id>
+    <title>Viaduct 4.6.0: Review sweep from a new contributor</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.24.2</id>
+    <title>bindery-cli 1.24.2: Bump the cquarry floor to 2.18.0</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.24.1</id>
     <title>bindery-cli 1.24.1: Rebuild the plugin ZIP byte-identically</title>
     <updated>2026-12-20T00:00:00Z</updated>
@@ -50,8 +74,20 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/dragon-agents/1.10.2</id>
+    <title>dragon-agents 1.10.2: doc-drift-auditor reads commit-message doc-claims against the touched files</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/dragon-agents/1.10.1</id>
     <title>dragon-agents 1.10.1: The 2026-12-20 debug wave: lead discipline, the claw lossy two-step, and the web-doctrine line</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/dragon-agents/codex/0.3.5</id>
+    <title>dragon-agents codex 0.3.5: doc-drift-auditor profile gains the commit-message doc-claims check</title>
     <updated>2026-12-20T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -268,42 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.10.0</id>
     <title>CalibreQuarry 4.10.0: Adopt cquarry 2.12 with hierarchy settings, catalogue guards, and search comments</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.9.1</id>
-    <title>CalibreQuarry 4.9.1: Read embedded comments correctly and require Bindery 1.9.8</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Framework/1.0.11</id>
-    <title>Framework 1.0.11: Filter TOC sidebars, close reflow gaps, and harden the sandbox</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Framework/1.0.10</id>
-    <title>Framework 1.0.10: Reconcile docs with code and prune superseded files</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Framework/1.0.9</id>
-    <title>Framework 1.0.9: Make the stress harness fail loudly and cover reflow formats</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Framework/1.0.8</id>
-    <title>Framework 1.0.8: Fix scroll damping, layout geometry, and state restore</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Framework/1.0.7</id>
-    <title>Framework 1.0.7: Enforce the byte cap on in-priority cached pages</title>
     <updated>2026-12-18T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
