@@ -3,10 +3,64 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-19T00:00:00Z</updated>
+  <updated>2026-12-20T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.24.1</id>
+    <title>bindery-cli 1.24.1: Rebuild the plugin ZIP byte-identically</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.24.0</id>
+    <title>bindery-cli 1.24.0: Doctor diagnoses undiscoverable EPUBCheck JARs; the ZIP setup route documented</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.23.2</id>
+    <title>bindery-cli 1.23.2: Share the measured-residual rule and document equal residuals</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.23.1</id>
+    <title>bindery-cli 1.23.1: Quote fast-sweep CSV paths and report unreadable audit files</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.23.0</id>
+    <title>bindery-cli 1.23.0: Refuse report collisions and stage forced repair copies</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/cquarry/2.18.0</id>
+    <title>cquarry 2.18.0: Audit enhancements, split test suites, and package metadata</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/cquarry/2.17.2</id>
+    <title>cquarry 2.17.2: Write, read, and docs fix sweep</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/dragon-agents/1.10.1</id>
+    <title>dragon-agents 1.10.1: The 2026-12-20 debug wave: lead discipline, the claw lossy two-step, and the web-doctrine line</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/dragon-agents/codex/0.3.4</id>
+    <title>dragon-agents codex 0.3.4: Profile propagation wave: seven seats carry the 2026-12-20 charter amendments</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-19/CalibreQuarry/4.22.0</id>
     <title>CalibreQuarry 4.22.0: Native annotations and notes surfaces on the shipped engine tiers (issue #188</title>
@@ -22,6 +76,12 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-19/bindery-cli/1.22.1</id>
     <title>bindery-cli 1.22.1: Extend the #62 residual rule to equal repair records</title>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry/2.17.1</id>
+    <title>cquarry 2.17.1: Trash containment, batch rollback, and recovery-integrity hotfixes</title>
     <updated>2026-12-19T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -244,66 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-18/Framework/1.0.7</id>
     <title>Framework 1.0.7: Enforce the byte cap on in-priority cached pages</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Framework/1.0.6</id>
-    <title>Framework 1.0.6: Close reflow injection and WebView policy gaps</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Quire/1.11.0</id>
-    <title>Quire 1.11.0: Internal (#48, #50): the evaluator split along its natural seams (tags, mixed-line recognizers, unit bridge, numbat code generation, scalar walk), function parameters became a typed `FnParam` enum instead of strings re-parsed per dispatch, and the date-shape and assignment-header rules each live in one shared helper.</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Quire/1.10.0</id>
-    <title>Quire 1.10.0: Changed (#51): the two dev torture sheets (Stress Test, Error Zoo) no longer appear in the template menu; they show only under `QUIRE_DEBUG=1`.</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Quire/1.9.0</id>
-    <title>Quire 1.9.0: Added (#47): numbers read with underscore digit separators (`420_000`, `1_000.50`) and hex/binary literals (`0x215c`, `0b1010`) on both the scalar and unit paths, so the hex and binary answer formats round-trip.</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Quire/1.8.0</id>
-    <title>Quire 1.8.0: Added (#46): selecting two or more answered lines shows their dimension-checked sum live in the header.</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Quire/1.7.0</id>
-    <title>Quire 1.7.0: Added (#45): the editor traces the reference graph around the caret.</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Quire/1.6.0</id>
-    <title>Quire 1.6.0: Added (#40): `quire-cli` reads the same offline ECB cache the GUI keeps (currency sheets answer without the app), JSON failed lines carry `&quot;error&quot;:true` so scripts never string-match error text, and the CLI gains `--version`, `--` end-of-options handling, a trailing newline on `--help`, and real stdin I/O error messages.</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Quire/1.5.14</id>
-    <title>Quire 1.5.14: Fixed (#31): the currency cache no longer reads GSettings before the schema installs (startup could abort on an uninstalled schema when a cached rates file existed), and a rates fetch validates before it touches the cache: a 10-second timeout, non-success statuses rejected, the body checked for the ECB envelope and rate entries, and the write lands through a temp file and atomic rename.</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Quire/1.5.13</id>
-    <title>Quire 1.5.13: Fixed (#28): Ctrl+clicking a task checkbox toggles the character inside the brackets again; the click used to delete the `[` and corrupt the line into `- x ] item`.</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/Quire/1.5.12</id>
-    <title>Quire 1.5.12: Fixed (#23): function clause selection follows spec.md exactly - literal-pattern clauses match before general ones and the nearest definition wins, so a general clause defined first no longer swallows the base case (`fact(n)` before `fact(0)` now answers 120) and a redefinition under a new parameter name wins below.</title>
     <updated>2026-12-18T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
