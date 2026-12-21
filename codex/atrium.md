@@ -8,7 +8,7 @@ permalink: /codex/atrium/
 
 <p class="codex-meta">Rust <span class="stack-sep">·</span> GTK4 <span class="stack-sep">·</span> tokio <span class="stack-sep">·</span> SQLite <span class="stack-sep">·</span> <span class="status status--shipping">shipping</span></p>
 
-The native Linux task manager you grow into, not out of. Atrium takes cues from Things 3 and OmniFocus and can round-trip plain-text Org without asking you to open Emacs. Simple Mode keeps the day’s list in view. Builder Mode adds tools for dependencies, recurring projects, better scheduling, and review. Both show the same tasks.
+The native Linux task manager you grow into, not out of. Atrium takes cues from Things 3 and OmniFocus and can round-trip plain-text Org without asking you to open Emacs. Simple Mode keeps the day's list in view. Builder Mode adds tools for dependencies, recurring projects, better scheduling, and review. Both show the same tasks.
 
 {% include atrium-modes-plate.html %}
 

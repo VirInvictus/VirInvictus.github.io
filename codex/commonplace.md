@@ -14,6 +14,6 @@ The Notational Velocity line is where "search becomes creation" comes from: one 
 
 Notes stay in a folder you can open with any editor. Search narrows the list as you type, and links and tags give you other ways back to a note. The command line can search, create, edit and export notes without opening the desktop app.
 
-The GTK app’s core is the two-pane layout and the single search field. The [project README](https://github.com/VirInvictus/Commonplace#status) distinguishes what the desktop app provides from the CLI and engine.
+The GTK app's core is the two-pane layout and the single search field. The [project README](https://github.com/VirInvictus/Commonplace#status) distinguishes what the desktop app provides from the CLI and engine.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/Commonplace">github.com/VirInvictus/Commonplace →</a></p>

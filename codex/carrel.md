@@ -12,13 +12,15 @@ A carrel is a private desk in a library, and that is the whole design brief: no 
 
 {% include carrel-library-plate.html %}
 
-Carrel attaches Calibre’s database read-only. There is no sign-in prompt: this is for one reader on a trusted setup, not a public library server. See the [deployment notes](https://github.com/VirInvictus/Carrel-calibre-web#running-it) before exposing it beyond your own machine or network.
+Carrel attaches Calibre's database read-only. There is no sign-in prompt: this is for one reader on a trusted setup, not a public library server. See the [deployment notes](https://github.com/VirInvictus/Carrel-calibre-web#running-it) before exposing it beyond your own machine or network.
 
 **The search bar speaks Calibre.** Try `author:"King"` or a hierarchical tag like `tags:Fic.Fantasy`. Search uses [cquarry](/codex/cquarry/) for field names, Boolean queries and virtual libraries.
 
-**Wings** are Calibre’s virtual libraries, shown in the sidebar. Browse a nested category tree or press Ctrl+K to jump to a section. If nothing matches, the palette runs a search.
+**Wings** are Calibre's virtual libraries, shown in the sidebar. Browse a nested category tree or press Ctrl+K to jump to a section. If nothing matches, the palette runs a search.
 
 The theme stopped being a theme. Carrel owns its stylesheet now: ledger hairlines instead of cards, serif for prose, mono for labels and counts. Charts use a single colour ramp for magnitude and labels for identity.
+
+Not sure this is the tool for the job? [Which Calibre tool do I need?](/calibre-tools/) compares them.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/Carrel">github.com/VirInvictus/Carrel →</a></p>
 <p class="codex-link"><a href="https://github.com/VirInvictus/Carrel-calibre-web">github.com/VirInvictus/Carrel-calibre-web →</a></p>

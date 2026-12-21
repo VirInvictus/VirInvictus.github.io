@@ -14,6 +14,6 @@ Colophon is a native Linux viewer for [KOReader](https://koreader.rocks/) readin
   <img src="{{ '/assets/img/colophon-per-book.webp' | relative_url }}" alt="Colophon's per-book view: a reading-stats table above the pace-through-the-book and reading-speed charts, all drawn in Cairo" loading="lazy">
 </div>
 
-You can supply individual book sidecars to place highlights and use KOReader’s own finished status. Colophon does not scan the device for them. A colophon is the note printers put at the end of a book, the book’s own record of its production; this turns that idea toward the reading.
+You can supply individual book sidecars to place highlights and use KOReader's own finished status. Colophon does not scan the device for them. A colophon is the note printers put at the end of a book, the book's own record of its production; this turns that idea toward the reading.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/Colophon">github.com/VirInvictus/Colophon →</a></p>

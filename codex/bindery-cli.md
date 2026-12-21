@@ -33,4 +33,6 @@ Use `bindery observe` for a library-wide report. Saving a repaired file or insta
 
 In a 7,764-book comparison of my library I looked at where EPUBCheck and epubveri disagreed. The [upstream discussion](https://github.com/veripublica/epubveri/issues/153#issuecomment-7398162685) records the fixes and the 33 test books that came out of the work.
 
+Not sure this is the tool for the job? [Which Calibre tool do I need?](/calibre-tools/) compares them.
+
 <p class="codex-link"><a href="https://github.com/VirInvictus/bindery-cli">github.com/VirInvictus/bindery-cli →</a></p>

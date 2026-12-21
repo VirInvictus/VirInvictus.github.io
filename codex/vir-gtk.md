@@ -8,7 +8,7 @@ permalink: /codex/vir-gtk/
 
 <p class="codex-meta">Rust <span class="stack-sep">·</span> GTK4 <span class="stack-sep">·</span> gio <span class="stack-sep">·</span> <span class="status status--complete">complete</span></p>
 
-A shared styling library for the Linux desktop apps in this collection. It lets them follow the desktop’s light or dark preference while keeping a common look.
+A shared styling library for the Linux desktop apps in this collection. It lets them follow the desktop's light or dark preference while keeping a common look.
 
 The collection's GTK4 apps share one visual identity, and this is the library that carries it: the shared Kanagawa Dragon stylesheet and desktop-portal plumbing behind **[Atrium](/codex/atrium/)**, **[Conservatory](/codex/conservatory/)**, **[Viaduct](/codex/viaduct/)**, **[Quire](/codex/quire/)**, **[Docket](/codex/docket/)**, and **[Commonplace](https://github.com/VirInvictus/Commonplace)**, with `libadwaita` removed in favour of a flat Kanagawa theme the library itself owns.
 

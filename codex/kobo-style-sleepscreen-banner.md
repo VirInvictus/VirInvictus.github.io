@@ -8,7 +8,7 @@ permalink: /codex/kobo-style-sleepscreen-banner/
 
 <p class="codex-meta">Lua <span class="stack-sep">·</span> KOReader <span class="stack-sep">·</span> <span class="status status--complete">complete</span></p>
 
-This KOReader patch lays a Kobo-style floating card over the sleeping reader’s book cover. It shows the title, your configured progress line, and optionally a random highlight. The card’s rounded corners and hard shadow make it look like a tag resting on the cover.
+This KOReader patch lays a Kobo-style floating card over the sleeping reader's book cover. It shows the title, your configured progress line, and optionally a random highlight. The card's rounded corners and hard shadow make it look like a tag resting on the cover.
 
 {% include sleep-banner-preview-plate.html %}
 

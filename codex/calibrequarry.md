@@ -31,7 +31,7 @@ This reports library problems without editing the database or book files.
 
 Find books without covers or ratings, gaps in series, and possible duplicates. Build an author catalogue, compare virtual libraries, or export results to CSV or JSON. The PyPI package is called `calibrequarry`; it installs the `cquarry` command.
 
-[Audit a Calibre virtual library from the command line](/guides/audit-calibre-virtual-library/).
+[Audit a Calibre virtual library from the command line](/guides/audit-calibre-virtual-library/). Not sure which tool fits the job? [Which Calibre tool do I need?](/calibre-tools/) compares them.
 
 ## When you want to make changes
 
@@ -41,6 +41,6 @@ Reports are read-only. Single-book edits can write immediately; bulk and schema 
 
 One audit found a copy of *Programming Clojure* carrying the ISBN for *tmux 2*. The checksum passed. The optional `audit_isbns` plugin checks what the book actually prints rather than trusting metadata that may already be wrong. It reports cases for a human to review; it does not make corrections.
 
-The [plugin collection](/codex/cquarry-plugins/) includes ports of kiwidude68’s Quality Check, Extract ISBN, and Find Duplicates, alongside library-specific tools. `cquarry plugin run` previews by default.
+The [plugin collection](/codex/cquarry-plugins/) includes ports of kiwidude68's Quality Check, Extract ISBN, and Find Duplicates, alongside library-specific tools. `cquarry plugin run` previews by default.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/CalibreQuarry">github.com/VirInvictus/CalibreQuarry →</a></p>

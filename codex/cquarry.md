@@ -14,6 +14,8 @@ This library powers **[CalibreQuarry](/codex/calibrequarry/)** (CLI/TUI), **[Her
 
 Its recursive-descent parser covers exact and substring matches, Boolean logic, relative dates, custom columns, identifiers, and nested virtual libraries without starting Calibre. It doesn't evaluate Calibre template searches; dotted tag matching and regular expressions also have deliberate differences.
 
-The write module can restore records from Calibre’s trash, edit metadata, and manage custom columns. The shared helpers also give the frontend apps the same view of identifiers, authors, tags, and virtual libraries. See the [API documentation](https://github.com/VirInvictus/cquarry#readme) before writing to a library.
+The write module can restore records from Calibre's trash, edit metadata, and manage custom columns. The shared helpers also give the frontend apps the same view of identifiers, authors, tags, and virtual libraries. See the [API documentation](https://github.com/VirInvictus/cquarry#readme) before writing to a library.
+
+Not sure this is the tool for the job? [Which Calibre tool do I need?](/calibre-tools/) compares them.
 
 <p class="codex-link"><a href="https://github.com/VirInvictus/cquarry">github.com/VirInvictus/cquarry →</a></p>
