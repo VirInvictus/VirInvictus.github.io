@@ -3,7 +3,7 @@ layout: post
 image: /assets/img/og-card.png
 title: "Repair a broken EPUB from the command line"
 date: 2026-12-20
-description: Preview and validate EPUB repairs with bindery and EPUBCheck: probe a single book, write the fixed copy, and dry-run a repair sweep across a Calibre library.
+description: "Preview and validate EPUB repairs with bindery and EPUBCheck: probe a single book, write the fixed copy, and dry-run a repair sweep across a Calibre library."
 permalink: /guides/repair-a-broken-epub/
 ---
 
