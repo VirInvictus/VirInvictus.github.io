@@ -1,0 +1,21 @@
+# Vir Invictus
+
+> Brandon LaRocque builds Calibre library tools, EPUB repair software, and native Linux applications. Local-first, read-only by default, no cloud services. Open source under VirInvictus on GitHub.
+
+## Calibre tools
+
+- [Which Calibre tool do I need?](https://virinvictus.github.io/calibre-tools/): decision guide for the tools below, with install commands for each job.
+- [CalibreQuarry](https://virinvictus.github.io/codex/calibrequarry/): terminal toolkit that searches and audits a Calibre library. Reports are read-only; writes are opt-in and previewed. PyPI package: `calibrequarry`, command: `cquarry`.
+- [bindery-cli](https://virinvictus.github.io/codex/bindery/): EPUB repair validated by EPUBCheck. Previews before writing; `bindery observe` censuses a whole library. PyPI package: `bindery-cli`.
+- [cquarry](https://virinvictus.github.io/codex/cquarry/): standard-library Python package for reading and searching Calibre's `metadata.db`, saved virtual libraries included. Writes live in a separate `cquarry.write` module. PyPI package: `cquarry`.
+- [Hermitage](https://virinvictus.github.io/codex/hermitage/): native Linux GTK4 cover gallery for a Calibre library, opened read-only.
+- [Carrel](https://virinvictus.github.io/codex/carrel/): single-reader web reading room for a Calibre library, catalogue attached read-only.
+
+## Guides
+
+- [Audit a Calibre virtual library from the command line](https://virinvictus.github.io/guides/audit-calibre-virtual-library/)
+
+## Catalogue
+
+- [Software catalogue](https://virinvictus.github.io/codex/): every project, grouped by what it does.
+- [The Annals](https://virinvictus.github.io/patchnotes/): every release, logged nightly.
