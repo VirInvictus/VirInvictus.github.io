@@ -3,10 +3,58 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-20T00:00:00Z</updated>
+  <updated>2026-12-21T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/CalibreQuarry/4.27.0</id>
+    <title>CalibreQuarry 4.27.0: Add embedded-metadata intake stamping</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/cquarry-plugins/0.22.0</id>
+    <title>cquarry-plugins 0.22.0: Improve review imports and Quality Check dispatch</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/cquarry-plugins/0.21.3</id>
+    <title>cquarry-plugins 0.21.3: Exercise real Calibre workers in CI</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/dragon-agents/1.10.4</id>
+    <title>dragon-agents 1.10.4: The 2026-12-21 debug wave: ten charter amendments (#78-#87)</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/dragon-agents/codex/0.3.7</id>
+    <title>dragon-agents codex 0.3.7: Propagate the 2026-12-21 debug wave into the profiles</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/CalibreQuarry/4.26.0</id>
+    <title>CalibreQuarry 4.26.0: Clarify reports and handle occupied add paths</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/CalibreQuarry/4.25.0</id>
+    <title>CalibreQuarry 4.25.0: Protect reviewed metadata during phase 2 imports</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/CalibreQuarry/4.24.0</id>
+    <title>CalibreQuarry 4.24.0: Annotation read coherence and the add_missing policy</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/CalibreQuarry/4.23.0</id>
     <title>CalibreQuarry 4.23.0: cquarry 2.18 adoption</title>
@@ -20,8 +68,80 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/Carrel-calibre-web/0.6.52</id>
+    <title>Carrel-calibre-web 0.6.52: The bulk format sizes and the change-token refresh</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/Carrel-calibre-web/0.6.51</id>
+    <title>Carrel-calibre-web 0.6.51: The cquarry 2.18.0 adoption</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/Conservatory/0.10.9</id>
+    <title>Conservatory 0.10.9: make write-back and diagnostics reliable</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/Framework/1.0.15</id>
+    <title>Framework 1.0.15: Document reality: CI display runs, test names, sandbox scope, and the Flathub checklist</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/Framework/1.0.14</id>
+    <title>Framework 1.0.14: Give format routing one source and make window actions honest</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/Framework/1.0.13</id>
+    <title>Framework 1.0.13: Make state, search labels, EPUB paths, and the smoke gate behave as documented</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/Framework/1.0.12</id>
+    <title>Framework 1.0.12: Restore reading positions honestly, repair native install, and refresh the DjVu pin</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/Viaduct/4.6.1</id>
+    <title>Viaduct 4.6.1: Review sweep follow-ups</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/Viaduct/4.6.0</id>
     <title>Viaduct 4.6.0: Review sweep from a new contributor</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.25.0</id>
+    <title>bindery-cli 1.25.0: Bounded validator evidence on rejected repairs</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.24.5</id>
+    <title>bindery-cli 1.24.5: Correct guard and fast-sweep paths; sync contributor docs</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.24.4</id>
+    <title>bindery-cli 1.24.4: Stop DTD text rewrites and NCX UID corruption in the repair core</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/bindery-cli/1.24.3</id>
+    <title>bindery-cli 1.24.3: Guard report destinations against library state and census inputs</title>
     <updated>2026-12-20T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -62,6 +182,12 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/cquarry/2.19.0</id>
+    <title>cquarry 2.19.0: Write-path safety, recovery reporting, and export budget fixes</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/cquarry/2.18.0</id>
     <title>cquarry 2.18.0: Audit enhancements, split test suites, and package metadata</title>
     <updated>2026-12-20T00:00:00Z</updated>
@@ -70,6 +196,24 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/cquarry/2.17.2</id>
     <title>cquarry 2.17.2: Write, read, and docs fix sweep</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/cquarry-plugins/0.21.2</id>
+    <title>cquarry-plugins 0.21.2: Correct page metrics and EPUB ISBN discovery</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/cquarry-plugins/0.21.1</id>
+    <title>cquarry-plugins 0.21.1: Guard plugin writes and search selection</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/dragon-agents/1.10.3</id>
+    <title>dragon-agents 1.10.3: issue-census dereferences annotated tags before SHA comparison</title>
     <updated>2026-12-20T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -86,6 +230,12 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/dragon-agents/codex/0.3.6</id>
+    <title>dragon-agents codex 0.3.6: issue-census profile gains the annotated-tag dereference rule</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/dragon-agents/codex/0.3.5</id>
     <title>dragon-agents codex 0.3.5: doc-drift-auditor profile gains the commit-message doc-claims check</title>
     <updated>2026-12-20T00:00:00Z</updated>
@@ -94,6 +244,18 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/dragon-agents/codex/0.3.4</id>
     <title>dragon-agents codex 0.3.4: Profile propagation wave: seven seats carry the 2026-12-20 charter amendments</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/vir-tui/2.7.0</id>
+    <title>vir-tui 2.7.0: Batch 2 of the 2026-12-20 issue sweep (#26, #32, #33, #35): narrow panes keep their content, the public session and capture types tell the truth, and the capture wrapper stops resetting a healthy terminal.</title>
+    <updated>2026-12-20T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-20/vir-tui/2.6.1</id>
+    <title>vir-tui 2.6.1: Correctness fixes from the 2026-12-20 issue sweep (#19-#25, #34), with Brandon's policy calls applied (an unclaimed q quits; nested sessions borrow the enclosing screen), plus the docs refreshes (#27-#30).</title>
     <updated>2026-12-20T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -143,168 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry-plugins/0.20.1</id>
     <title>cquarry-plugins 0.20.1: Build test scratch libraries on authentic v28 DDL</title>
     <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry-plugins/0.20.0</id>
-    <title>cquarry-plugins 0.20.0: Delegate path construction and adopt scoped plan seams</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry-plugins/0.19.0</id>
-    <title>cquarry-plugins 0.19.0: Implement note normalization on the host notes seam</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry-plugins/0.18.0</id>
-    <title>cquarry-plugins 0.18.0: Adopt cquarry bulk format reads and rating helpers</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/dragon-agents/1.10.0</id>
-    <title>dragon-agents 1.10.0: deep-auditor, the GLM-5.4 deep audit seat; the #62-#66 charter wave</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/dragon-agents/1.9.3</id>
-    <title>dragon-agents 1.9.3: Research appendix refreshed against December state; vendored herald skill invocation-locked</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/dragon-agents/codex/0.3.3</id>
-    <title>dragon-agents codex 0.3.3: Profile refresh wave: 18 seats re-derived from their current charters</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/dragon-agents/codex/0.3.2</id>
-    <title>dragon-agents codex 0.3.2: Add the dragon-deep-auditor profile for the roster's forty-first seat</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/eff4ec839775</id>
-    <title>opends: Reference corrections</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/gpl-disasm/0.10.0</id>
-    <title>opends gpl-disasm 0.10.0: Correct the kind-2 (uncompressed) string decode to the engine's actual semantics: the reader computes `(stored &lt;&lt; 2) &amp; 0xFF` -- a shift that drops the carried bits, not the rotate the 2026-09-19 interpreter read recorded -- so no stored byte can decode to the 0x03 terminator and the form cannot terminate (it runs to the 299-char cap).</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/gpl-asm/0.10.2</id>
-    <title>opends gpl-asm 0.10.2: Refuse to encode uncompressed (0x02) strings.</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/gpl-text/0.1.1</id>
-    <title>opends gpl-text 0.1.1: Refuse edits to uncompressed (0x02) string spans on the same grounds as gpl-asm 0.10.2: the engine's kind-2 form cannot terminate, so the rotate-right repack could not have produced bytes that decode back as the replacement (#59).</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/eff4ec839775</id>
-    <title>opends: Reference corrections</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/darkfix-ds1/0.2.0-beta.5</id>
-    <title>opends darkfix-ds1 0.2.0-beta.5: Re-encode fix.ds1.tracking's three class-slot detours with Calvin Rodo's exact expression bytes.</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/image-extract/0.5.3</id>
-    <title>opends image-extract 0.5.3: Leave index-0 runs uncovered by emitted spans so they render transparent, matching the original engine's rule that pixels no span touches stay background while index 0 inside a span is an ordinary solid colour (transparency semantics per the Arkana-Mechanika-Studios sprite report).</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/opends/image-extract/0.5.2</id>
-    <title>opends image-extract 0.5.2: Write the DS1 RLE span header's decoded pixel count (byte 2 of each span header, previously zero) and split spans before they exceed 255 decoded pixels as well as 255 encoded bytes, so the one-byte count always fits.</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.20.1</id>
-    <title>CalibreQuarry 4.20.1: Same-day preemption notes survive the staging move</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.20.0</id>
-    <title>CalibreQuarry 4.20.0: Entity scoping, custom-column entity kinds, and the slice-E leftovers (issue #186 slice E</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.19.0</id>
-    <title>CalibreQuarry 4.19.0: Virtual-library CRUD on the engine wrappers and the schema-verb completion (issue #186 slice D</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.18.0</id>
-    <title>CalibreQuarry 4.18.0: Metadata setters on the write and set doors (issue #186 slice C</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.17.0</id>
-    <title>CalibreQuarry 4.17.0: Format-file verbs on the single-book write door (issue #186 slice B</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.16.0</id>
-    <title>CalibreQuarry 4.16.0: Native run add and run maintain (issue #186 slice A</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.15.0</id>
-    <title>CalibreQuarry 4.15.0: Decompose run.py into acquisition-phase modules</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.14.0</id>
-    <title>CalibreQuarry 4.14.0: Split cli.py onto a declarative read-mode table</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.13.0</id>
-    <title>CalibreQuarry 4.13.0: Structured write previews for set and schema dry runs</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.12.0</id>
-    <title>CalibreQuarry 4.12.0: Bulk the catalogue-integrity OPF path reads</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.11.0</id>
-    <title>CalibreQuarry 4.11.0: Exclude non-book files from intake and name the no-change refusal</title>
-    <updated>2026-12-18T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-18/CalibreQuarry/4.10.0</id>
-    <title>CalibreQuarry 4.10.0: Adopt cquarry 2.12 with hierarchy settings, catalogue guards, and search comments</title>
-    <updated>2026-12-18T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
