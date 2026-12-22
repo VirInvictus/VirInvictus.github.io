@@ -3,13 +3,37 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-21T00:00:00Z</updated>
+  <updated>2026-12-22T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-22/opends/7da924233d1e</id>
+    <title>opends: Preserver round 3: the record verdicts and the settled statics</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/CalibreQuarry/4.28.0</id>
+    <title>CalibreQuarry 4.28.0: Preserve labeled ISBN evidence</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-21/CalibreQuarry/4.27.0</id>
     <title>CalibreQuarry 4.27.0: Add embedded-metadata intake stamping</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/Conservatory/0.10.10</id>
+    <title>Conservatory 0.10.10: keep playback, queues, and scrobbles in sync</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/cquarry-plugins/0.23.0</id>
+    <title>cquarry-plugins 0.23.0: Add planned standalone EPUB batch exports</title>
     <updated>2026-12-21T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -34,6 +58,18 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-21/dragon-agents/codex/0.3.7</id>
     <title>dragon-agents codex 0.3.7: Propagate the 2026-12-21 debug wave into the profiles</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/opends/ffaa1998bdca</id>
+    <title>opends: The Preserver follow-up: acid split, draw-y settled, Arkana verdicts</title>
+    <updated>2026-12-21T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-21/opends/cd07202c8623</id>
+    <title>opends: The Preserver relay and the settled contradictions</title>
     <updated>2026-12-21T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -268,42 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-19/CalibreQuarry/4.21.0</id>
     <title>CalibreQuarry 4.21.0: The notes.db write seam behind the write rails (issue #113 seam 3</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/bindery-cli/1.22.1</id>
-    <title>bindery-cli 1.22.1: Extend the #62 residual rule to equal repair records</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry/2.17.1</id>
-    <title>cquarry 2.17.1: Trash containment, batch rollback, and recovery-integrity hotfixes</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry/2.17.0</id>
-    <title>cquarry 2.17.0: Real book scoping for the annotation reindex</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry/2.16.0</id>
-    <title>cquarry 2.16.0: Public book-directory reader on the write handle</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry-plugins/0.21.0</id>
-    <title>cquarry-plugins 0.21.0: Adopt scoped custom-column renames</title>
-    <updated>2026-12-19T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-19/cquarry-plugins/0.20.1</id>
-    <title>cquarry-plugins 0.20.1: Build test scratch libraries on authentic v28 DDL</title>
     <updated>2026-12-19T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
