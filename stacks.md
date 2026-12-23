@@ -40,7 +40,7 @@ The tree above is how I file the shelf; this is how the Library of Congress woul
 ## IV. The Ladder
 {: #the-ladder}
 
-Series are tracked the way a librarian tracks them: by owned depth, not by ambition. 1,171 series live on the shelf; the ten deepest stand below, and the dagger marks the volumes a run skipped on the way up. Completeness is a different question and this page does not pretend to answer it.
+Series are tracked the way a librarian tracks them: by owned depth, not by ambition. 1,172 series live on the shelf; the ten deepest stand below, and the dagger marks the volumes a run skipped on the way up. Completeness is a different question and this page does not pretend to answer it.
 
 <dl class="canon-ledger" aria-label="Deepest series by owned volumes">
 <dt>Discworld</dt>
