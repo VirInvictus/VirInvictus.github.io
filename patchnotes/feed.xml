@@ -128,6 +128,12 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-22/dragon-agents/1.10.6</id>
+    <title>dragon-agents 1.10.6: The pipeline seats retarget at the library's cross-agent .agents tree</title>
+    <updated>2026-12-22T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-22/dragon-agents/1.10.5</id>
     <title>dragon-agents 1.10.5: Set-diff discipline names fd's hidden-dir pruning; debug filings default to priority: low</title>
     <updated>2026-12-22T00:00:00Z</updated>
@@ -298,12 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/Viaduct/4.6.1</id>
     <title>Viaduct 4.6.1: Review sweep follow-ups</title>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-20/Viaduct/4.6.0</id>
-    <title>Viaduct 4.6.0: Review sweep from a new contributor</title>
     <updated>2026-12-20T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
