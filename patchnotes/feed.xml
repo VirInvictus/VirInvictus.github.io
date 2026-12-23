@@ -3,10 +3,16 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-22T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.0</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-23/opends/xmi2mid/0.1.2</id>
+    <title>opends xmi2mid 0.1.2: Raise `XmiError` with the offset for truncated `TIMB`, `RBRN`, meta, SysEx, and channel events instead of a raw `struct.error`, an `IndexError`, or a corrupt SMF track whose meta length exceeds its data (#88).</title>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-22/2-kobo-style-sleepscreen-banner-prettified/2.3.0</id>
     <title>2-kobo-style-sleepscreen-banner-prettified 2.3.0: Add live banner preview and dark-card night-mode polarity</title>
@@ -298,12 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-20/Framework/1.0.12</id>
     <title>Framework 1.0.12: Restore reading positions honestly, repair native install, and refresh the DjVu pin</title>
-    <updated>2026-12-20T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-20/Viaduct/4.6.1</id>
-    <title>Viaduct 4.6.1: Review sweep follow-ups</title>
     <updated>2026-12-20T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
