@@ -122,6 +122,12 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry-plugins/0.23.1</id>
+    <title>cquarry-plugins 0.23.1: Prevent unsafe plugin writes and misleading export results</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-26/lattice-music/6.12.1</id>
     <title>lattice-music 6.12.1: Verify exact bytes and block late collisions in flac2opus</title>
     <updated>2026-12-26T00:00:00Z</updated>
@@ -298,12 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-24/bindery-cli/1.25.7</id>
     <title>bindery-cli 1.25.7: Fix atomic replacement of long filenames</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-24/bindery-pr279-review/1.25.7</id>
-    <title>bindery-pr279-review 1.25.7: Fix atomic replacement of long filenames</title>
     <updated>2026-12-24T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
