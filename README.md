@@ -2,7 +2,7 @@
 layout: default
 image: /assets/img/og-card.png
 title: Vir Invictus
-seo_title: "Brandon LaRocque | Linux & Calibre Tools"
+seo_title: "Vir Invictus · Brandon LaRocque | Linux & Calibre Tools"
 description: "Brandon LaRocque builds Calibre library tools, EPUB repair software, and native Linux apps, and writes about reverse-engineering Dark Sun."
 permalink: /
 ---
