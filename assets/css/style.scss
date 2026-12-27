@@ -126,18 +126,42 @@ body {
   margin: 0;
 }
 
-.masthead__glint { display: none; }
+.masthead__glint {
+  display: none;
+  position: absolute;
+  top: -1px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  overflow: hidden;
+  contain: paint;
+  pointer-events: none;
+}
+/* The gilt edge the sweep leaves behind: a 1px peach hairline on the border,
+   tapered to nothing at the corners, resting at partial opacity. The sweep
+   lays this finish down rather than fading to nothing. */
+.masthead__glint::after {
+  content: "";
+  position: absolute;
+  top: 1px;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg,
+    transparent,
+    var(--peach) 10%,
+    var(--peach) 90%,
+    transparent);
+  opacity: .45;
+}
 @media (prefers-reduced-motion: no-preference) {
   .masthead__glint {
     display: block;
-    position: absolute;
-    top: -1px;
-    left: 0;
-    right: 0;
-    height: 2px;
-    overflow: hidden;
-    contain: paint;
-    pointer-events: none;
+    /* Both layers run the same linear curve over the same window, so the
+       gilt's clip edge tracks the beam's leading edge exactly. */
+  }
+  .masthead__glint::after {
+    animation: masthead-gilt 2.4s linear 180ms 1 both;
   }
   .masthead__glint::before {
     content: "";
@@ -156,6 +180,13 @@ body {
     86% { opacity: .86; }
     100% { left: 100%; opacity: 0; }
   }
+  @keyframes masthead-gilt {
+    from { clip-path: inset(0 118% 0 0); }
+    to { clip-path: inset(0 0 0 0); }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .masthead__glint { display: block; }
 }
 
 /* ────────────── Sigils strip ────────────── */
