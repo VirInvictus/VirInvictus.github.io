@@ -3,10 +3,262 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-25T00:00:00Z</updated>
+  <updated>2026-12-26T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.1</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/CalibreQuarry/5.0.0</id>
+    <title>CalibreQuarry 5.0.0: Bind acquisition approvals and receipts to reviewed books</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/CalibreQuarry/4.31.4</id>
+    <title>CalibreQuarry 4.31.4: Preserve EPUB structure and publication identity</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/CalibreQuarry/4.31.3</id>
+    <title>CalibreQuarry 4.31.3: Reject blank write arguments and preserve intake review decisions</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.32.3</id>
+    <title>bindery-cli 1.32.3: Move page cover declarations to their image</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.32.2</id>
+    <title>bindery-cli 1.32.2: Keep cover declarations on the image</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.32.1</id>
+    <title>bindery-cli 1.32.1: Split the audit module and unify shared helpers</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.32.0</id>
+    <title>bindery-cli 1.32.0: Add bounded iterative repair</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.31.0</id>
+    <title>bindery-cli 1.31.0: Expose validator codes, epubveri evidence and accessibility metadata states</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.30.0</id>
+    <title>bindery-cli 1.30.0: Repair EPUB 3 landmarks, body roles and dead guide targets</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.29.0</id>
+    <title>bindery-cli 1.29.0: Repair legacy EPUB 2 attributes without losing presentation</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.28.0</id>
+    <title>bindery-cli 1.28.0: Repair EPUB 2 body-level inline content and nested anchors</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.27.0</id>
+    <title>bindery-cli 1.27.0: Repair unclosed inline elements and bare XHTML fragments</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.26.4</id>
+    <title>bindery-cli 1.26.4: Correct the manual, contracts and PyPI links</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.26.3</id>
+    <title>bindery-cli 1.26.3: Balance nested span unwrapping and check sweep options up front</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.26.2</id>
+    <title>bindery-cli 1.26.2: Refuse repairs on signed or contradictorily encrypted books</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.26.1</id>
+    <title>bindery-cli 1.26.1: Bind library installs to the bytes that were validated</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.23.0</id>
+    <title>cquarry 2.23.0: Add catalogue snapshot diffs and OPF contributor evidence</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.22.0</id>
+    <title>cquarry 2.22.0: Add dependency-aware virtual library management and analytics</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.21.3</id>
+    <title>cquarry 2.21.3: Verify installed wheels and repair the integration guide</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/lattice-music/6.12.1</id>
+    <title>lattice-music 6.12.1: Verify exact bytes and block late collisions in flac2opus</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/darkfix-ds1/0.2.0-beta.7</id>
+    <title>opends darkfix-ds1 0.2.0-beta.7: Make the final-battle edit an option</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/opends/0.2.0</id>
+    <title>opends opends 0.2.0: Find sibling tools and pass paths safely</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/dialog-extract/0.7.2</id>
+    <title>opends dialog-extract 0.7.2: Find debug builds and add a selftest</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/opcode-fuzz/0.3.2</id>
+    <title>opends opcode-fuzz 0.3.2: Find debug builds and add a selftest</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/gpl-disasm/0.11.0</id>
+    <title>opends gpl-disasm 0.11.0: Locate every string and name requests</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/gpl-asm/0.10.3</id>
+    <title>opends gpl-asm 0.10.3: Fix includes and short lines</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/gpl-text/0.2.0</id>
+    <title>opends gpl-text 0.2.0: Edit safely and translate in batches</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/region-render/0.10.0</id>
+    <title>opends region-render 0.10.0: Overlay blocked tiles and triggers</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/gff-edit/0.7.0</id>
+    <title>opends gff-edit 0.7.0: Keep extracted files inside the output folder</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/image-extract/0.6.0</id>
+    <title>opends image-extract 0.6.0: Keep frame order and share GIF assembly</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/font-extract/0.1.1</id>
+    <title>opends font-extract 0.1.1: Check glyph dimensions</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/ovr-carve/0.1.2</id>
+    <title>opends ovr-carve 0.1.2: Reject malformed maps</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/region-render/0.9.1</id>
+    <title>opends region-render 0.9.1: Draw DS2 entities upright</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/repro/0.5.1</id>
+    <title>opends repro 0.5.1: Keep the overlay on paths with spaces</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/save-inspect/0.9.10</id>
+    <title>opends save-inspect 0.9.10: Refuse corrupt saves and write safely</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/audio-extract/0.1.2</id>
+    <title>opends audio-extract 0.1.2: Bound malformed VOC blocks</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/ovr-map/0.4.2</id>
+    <title>opends ovr-map 0.4.2: Escape Ghidra scripts and check header bounds</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/atlas/0.1.2</id>
+    <title>opends atlas 0.1.2: Fix dialog navigation</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/darkfix-ds1/0.2.0-beta.6</id>
+    <title>opends darkfix-ds1 0.2.0-beta.6: Recover cleanly and choose fixes by flag</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/darkfix-ds2/0.2.0</id>
+    <title>opends darkfix-ds2 0.2.0: Match the DS1 applier</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-26/opends/verify-install/0.4.0</id>
+    <title>opends verify-install 0.4.0: Report repairs truthfully and accept any filename case</title>
+    <updated>2026-12-26T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-25/CalibreQuarry/4.31.2</id>
+    <title>CalibreQuarry 4.31.2: Reject misplaced CLI modifiers consistently</title>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-25/cquarry/2.21.2</id>
     <title>cquarry 2.21.2: Preserve OPF metadata and validate catalogue writes</title>
@@ -53,258 +305,6 @@
     <id>tag:virinvictus.github.io,2026:2026-12-24/bindery-pr279-review/1.25.7</id>
     <title>bindery-pr279-review 1.25.7: Fix atomic replacement of long filenames</title>
     <updated>2026-12-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-24/bindery-release-1.26.0/1.26.0</id>
-    <title>bindery-release-1.26.0 1.26.0: Structured doctor diagnostics and automation quickstart</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-24/bindery-release-1.26.0/1.25.7</id>
-    <title>bindery-release-1.26.0 1.25.7: Fix atomic replacement of long filenames</title>
-    <updated>2026-12-24T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-23/cquarry/2.20.1</id>
-    <title>cquarry 2.20.1: Safe list_union template evaluation</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-23/opends/xmi2mid/0.1.2</id>
-    <title>opends xmi2mid 0.1.2: Raise `XmiError` with the offset for truncated `TIMB`, `RBRN`, meta, SysEx, and channel events instead of a raw `struct.error`, an `IndexError`, or a corrupt SMF track whose meta length exceeds its data (#88).</title>
-    <updated>2026-12-23T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/2-kobo-style-sleepscreen-banner-prettified/2.3.0</id>
-    <title>2-kobo-style-sleepscreen-banner-prettified 2.3.0: Add live banner preview and dark-card night-mode polarity</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/2-kobo-style-sleepscreen-banner-prettified/2.2.0</id>
-    <title>2-kobo-style-sleepscreen-banner-prettified 2.2.0: Move Banner style into Sleep screen and polish font picker and margins</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/2-kobo-style-sleepscreen-banner-prettified/2.1.6</id>
-    <title>2-kobo-style-sleepscreen-banner-prettified 2.1.6: Decompose show(), cut dead style flags, and prune stale records</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/2-kobo-style-sleepscreen-banner-prettified/2.1.5</id>
-    <title>2-kobo-style-sleepscreen-banner-prettified 2.1.5: Fix sidecar writes, footer attribution, font fallbacks, and layout bugs</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/CalibreQuarry/4.31.1</id>
-    <title>CalibreQuarry 4.31.1: Reconcile the docs against the shipped surface</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/CalibreQuarry/4.31.0</id>
-    <title>CalibreQuarry 4.31.0: Machine output everywhere and modifier ownership</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/CalibreQuarry/4.30.0</id>
-    <title>CalibreQuarry 4.30.0: The TUI catch-up and the editor verb</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/CalibreQuarry/4.29.0</id>
-    <title>CalibreQuarry 4.29.0: Adopt cquarry 2.20.0</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/CalibreQuarry/4.28.1</id>
-    <title>CalibreQuarry 4.28.1: The audit fix wave</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-cli/1.25.6</id>
-    <title>bindery-cli 1.25.6: Fix audit URI, tocdrift, and duplicate-entry reporting; bump vir-tui floor</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-cli/1.25.5</id>
-    <title>bindery-cli 1.25.5: Fix OPF pass ordering, comment shielding, and transform edge cases</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-cli/1.25.4</id>
-    <title>bindery-cli 1.25.4: Harden archive, oracle, and evidence handling</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-cli/1.25.3</id>
-    <title>bindery-cli 1.25.3: Preserve embedded media and XML literals during watermark removal</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-cli/1.25.2</id>
-    <title>bindery-cli 1.25.2: Preserve DTD entities and repair spaced void tags</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-cli/1.25.1</id>
-    <title>bindery-cli 1.25.1: Protect the Calibre catalog from fast-sweep output</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-pr279-review/1.25.6</id>
-    <title>bindery-pr279-review 1.25.6: Fix audit URI, tocdrift, and duplicate-entry reporting; bump vir-tui floor</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-pr279-review/1.25.5</id>
-    <title>bindery-pr279-review 1.25.5: Fix OPF pass ordering, comment shielding, and transform edge cases</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-pr279-review/1.25.4</id>
-    <title>bindery-pr279-review 1.25.4: Harden archive, oracle, and evidence handling</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-pr279-review/1.25.3</id>
-    <title>bindery-pr279-review 1.25.3: Preserve embedded media and XML literals during watermark removal</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-pr279-review/1.25.2</id>
-    <title>bindery-pr279-review 1.25.2: Preserve DTD entities and repair spaced void tags</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-pr279-review/1.25.1</id>
-    <title>bindery-pr279-review 1.25.1: Protect the Calibre catalog from fast-sweep output</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-release-1.26.0/1.25.6</id>
-    <title>bindery-release-1.26.0 1.25.6: Fix audit URI, tocdrift, and duplicate-entry reporting; bump vir-tui floor</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-release-1.26.0/1.25.5</id>
-    <title>bindery-release-1.26.0 1.25.5: Fix OPF pass ordering, comment shielding, and transform edge cases</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-release-1.26.0/1.25.4</id>
-    <title>bindery-release-1.26.0 1.25.4: Harden archive, oracle, and evidence handling</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-release-1.26.0/1.25.3</id>
-    <title>bindery-release-1.26.0 1.25.3: Preserve embedded media and XML literals during watermark removal</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-release-1.26.0/1.25.2</id>
-    <title>bindery-release-1.26.0 1.25.2: Preserve DTD entities and repair spaced void tags</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/bindery-release-1.26.0/1.25.1</id>
-    <title>bindery-release-1.26.0 1.25.1: Protect the Calibre catalog from fast-sweep output</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/cquarry/2.20.0</id>
-    <title>cquarry 2.20.0: Composable queries, OPF diagnostics, and the consolidation pass</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/cquarry/2.19.4</id>
-    <title>cquarry 2.19.4: Write-edge value and preview parity fixes</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/cquarry/2.19.3</id>
-    <title>cquarry 2.19.3: OPF round-trip and recovery integrity</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/cquarry/2.19.2</id>
-    <title>cquarry 2.19.2: Read-path grammar and template fixes</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/cquarry/2.19.1</id>
-    <title>cquarry 2.19.1: Make notes snapshot and restore failures safe</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/dragon-agents/1.10.6</id>
-    <title>dragon-agents 1.10.6: The pipeline seats retarget at the library's cross-agent .agents tree</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/dragon-agents/1.10.5</id>
-    <title>dragon-agents 1.10.5: Set-diff discipline names fd's hidden-dir pruning; debug filings default to priority: low</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/opends/a8c77b2bd5d6</id>
-    <title>opends: Preserver round 4: the exit-preamble guards pinned</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/opends/7da924233d1e</id>
-    <title>opends: Preserver round 3: the record verdicts and the settled statics</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/vir-tui/2.8.0</id>
-    <title>vir-tui 2.8.0: Add active match highlights, menu page/default navigation, ASCII fallback, and FALLBACK deprecation</title>
-    <updated>2026-12-22T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-22/vir-tui/2.7.1</id>
-    <title>vir-tui 2.7.1: Fix CJK slicing, throttling, menu scroll, resize, typing, and docs drift</title>
-    <updated>2026-12-22T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
