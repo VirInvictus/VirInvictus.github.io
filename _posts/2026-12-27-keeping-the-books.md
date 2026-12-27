@@ -3,7 +3,7 @@ layout: post
 image: /assets/img/og-card.png
 title: "Keeping the Books: The Machinery of a Twelve-Thousand-Book Calibre Library"
 date: 2026-12-27
-description: The constitution, taxonomy, validator, toolchain, and three-phase pipeline behind a 12,273-book Calibre library: how cquarry, CalibreQuarry, and bindery-cli grew out of one hard rule, and how software agents do the labor while a human holds every irreversible pen.
+description: "The constitution, taxonomy, validator, toolchain, and three-phase pipeline behind a 12,273-book Calibre library: how cquarry, CalibreQuarry, and bindery-cli grew out of one hard rule, and how software agents do the labor while a human holds every irreversible pen."
 ---
 
 <div markdown="1" class="dropcap">
