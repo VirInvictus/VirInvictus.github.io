@@ -8,6 +8,36 @@
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.1</generator>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/bindery-cli/1.38.0</id>
+    <title>bindery-cli 1.38.0: Add the shared EPUB inspection graph and chapter-boundary detection</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry/3.4.0</id>
+    <title>cquarry 3.4.0: Add versioned preservation-event receipts</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry/3.3.0</id>
+    <title>cquarry 3.3.0: Recover interrupted write transactions after process death</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry/3.2.0</id>
+    <title>cquarry 3.2.0: Add annotation observation records and safe evidence export</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry/3.1.0</id>
+    <title>cquarry 3.1.0: Add reading-state snapshots and passage locators</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-27/dragon-agents/1.10.7</id>
     <title>dragon-agents 1.10.7: The pipeline seats adopt the CalibreQuarry 5.x acquisition contract</title>
     <updated>2026-12-27T00:00:00Z</updated>
@@ -16,6 +46,24 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-27/dragon-agents/codex/0.3.8</id>
     <title>dragon-agents codex 0.3.8: Propagate the 2026-12-26 contract and debug wave into the profiles</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/vir-tui/2.10.0</id>
+    <title>vir-tui 2.10.0: Add generic multi-item decision queue component</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/vir-tui/2.9.0</id>
+    <title>vir-tui 2.9.0: Add reusable rich-text spans, panels, and a strict HTML adapter</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/vir-tui/2.8.1</id>
+    <title>vir-tui 2.8.1: Neutralize untrusted terminal control sequences in display paths</title>
     <updated>2026-12-27T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -256,54 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.23.3</id>
     <title>cquarry 2.23.3: Correct virtual-library plans, contributor export, and catalogue evidence</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.23.2</id>
-    <title>cquarry 2.23.2: Correct read errors, category expressions, and regex screening</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.23.1</id>
-    <title>cquarry 2.23.1: Refuse occupied restores and validate write input</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.23.0</id>
-    <title>cquarry 2.23.0: Add catalogue snapshot diffs and OPF contributor evidence</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.22.0</id>
-    <title>cquarry 2.22.0: Add dependency-aware virtual library management and analytics</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.21.3</id>
-    <title>cquarry 2.21.3: Verify installed wheels and repair the integration guide</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry-plugins/0.23.5</id>
-    <title>cquarry-plugins 0.23.5: Preserve Modify EPUB jacket placement and restore Library Codes installation</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry-plugins/0.23.4</id>
-    <title>cquarry-plugins 0.23.4: Correct ISBN evidence and classification matching</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry-plugins/0.23.3</id>
-    <title>cquarry-plugins 0.23.3: Keep page and content audit reports accurate</title>
     <updated>2026-12-26T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
