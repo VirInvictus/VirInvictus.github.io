@@ -8,8 +8,74 @@
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.1</generator>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.13.2</id>
+    <title>CalibreQuarry 5.13.2: Keep files and paths where you left them</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.13.1</id>
+    <title>CalibreQuarry 5.13.1: Edit only the books and values you chose</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.13.0</id>
+    <title>CalibreQuarry 5.13.0: Scoped reads and typed operation descriptions</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.12.0</id>
+    <title>CalibreQuarry 5.12.0: Review batches and run plugins in the TUI</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.11.0</id>
+    <title>CalibreQuarry 5.11.0: Show a book as a card</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.10.0</id>
+    <title>CalibreQuarry 5.10.0: Show batch status and resume</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.9.0</id>
+    <title>CalibreQuarry 5.9.0: Preview and apply a whole batch's curation</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.8.0</id>
+    <title>CalibreQuarry 5.8.0: Plan and stage intake folders</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.7.0</id>
+    <title>CalibreQuarry 5.7.0: Stage and verify reconcile and flush writes</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.6.0</id>
+    <title>CalibreQuarry 5.6.0: Compare two copies of a PDF</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-27/bindery-cli/1.38.0</id>
     <title>bindery-cli 1.38.0: Add the shared EPUB inspection graph and chapter-boundary detection</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry/3.5.0</id>
+    <title>cquarry 3.5.0: Extend crash-durable recovery to every deferred write</title>
     <updated>2026-12-27T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -34,6 +100,48 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry/3.1.0</id>
     <title>cquarry 3.1.0: Add reading-state snapshots and passage locators</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry-plugins/0.26.0</id>
+    <title>cquarry-plugins 0.26.0: Compare explicit ebook editions and omnibus segments</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry-plugins/0.25.0</id>
+    <title>cquarry-plugins 0.25.0: Report ISBN and catalog-record provenance</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry-plugins/0.24.0</id>
+    <title>cquarry-plugins 0.24.0: Align search requirements, CLI behavior, and documentation</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry-plugins/0.23.9</id>
+    <title>cquarry-plugins 0.23.9: Align plugin helpers and their contracts</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry-plugins/0.23.8</id>
+    <title>cquarry-plugins 0.23.8: Reduce repeat scan work and cover plugin edge cases</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry-plugins/0.23.7</id>
+    <title>cquarry-plugins 0.23.7: Correct duplicate matching and exemptions</title>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-27/cquarry-plugins/0.23.6</id>
+    <title>cquarry-plugins 0.23.6: Hold unverified format transformations</title>
     <updated>2026-12-27T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -196,114 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.33.0</id>
     <title>bindery-cli 1.33.0: Complete NCX, package identifier, and empty navigation repairs</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.32.3</id>
-    <title>bindery-cli 1.32.3: Move page cover declarations to their image</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.32.2</id>
-    <title>bindery-cli 1.32.2: Keep cover declarations on the image</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.32.1</id>
-    <title>bindery-cli 1.32.1: Split the audit module and unify shared helpers</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.32.0</id>
-    <title>bindery-cli 1.32.0: Add bounded iterative repair</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.31.0</id>
-    <title>bindery-cli 1.31.0: Expose validator codes, epubveri evidence and accessibility metadata states</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.30.0</id>
-    <title>bindery-cli 1.30.0: Repair EPUB 3 landmarks, body roles and dead guide targets</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.29.0</id>
-    <title>bindery-cli 1.29.0: Repair legacy EPUB 2 attributes without losing presentation</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.28.0</id>
-    <title>bindery-cli 1.28.0: Repair EPUB 2 body-level inline content and nested anchors</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.27.0</id>
-    <title>bindery-cli 1.27.0: Repair unclosed inline elements and bare XHTML fragments</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.26.4</id>
-    <title>bindery-cli 1.26.4: Correct the manual, contracts and PyPI links</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.26.3</id>
-    <title>bindery-cli 1.26.3: Balance nested span unwrapping and check sweep options up front</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.26.2</id>
-    <title>bindery-cli 1.26.2: Refuse repairs on signed or contradictorily encrypted books</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/bindery-cli/1.26.1</id>
-    <title>bindery-cli 1.26.1: Bind library installs to the bytes that were validated</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/3.0.0</id>
-    <title>cquarry 3.0.0: Retire deprecated compatibility surfaces</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.25.0</id>
-    <title>cquarry 2.25.0: Add full-text coverage, metadata graph, and expected-series reads</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.24.0</id>
-    <title>cquarry 2.24.0: Add scoped integrity reports and batch curation dossiers</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.23.4</id>
-    <title>cquarry 2.23.4: Consolidate preference and entity helpers and repair the reference docs</title>
-    <updated>2026-12-26T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-26/cquarry/2.23.3</id>
-    <title>cquarry 2.23.3: Correct virtual-library plans, contributor export, and catalogue evidence</title>
     <updated>2026-12-26T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
