@@ -3,10 +3,154 @@
   <title>The Annals</title>
   <subtitle>Every release entry from the Vir Invictus workspace's patchnotes, newest first.</subtitle>
   <id>tag:virinvictus.github.io,2026:/patchnotes/</id>
-  <updated>2026-12-28T00:00:00Z</updated>
+  <updated>2026-12-29T00:00:00Z</updated>
   <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   <link rel="self" href="https://virinvictus.github.io/patchnotes/feed.xml"/>
   <generator>annals 0.9.1</generator>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/CalibreQuarry/5.26.0</id>
+    <title>CalibreQuarry 5.26.0: Merge missing metadata, rename tags in a set and summarize searches</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/CalibreQuarry/5.25.0</id>
+    <title>CalibreQuarry 5.25.0: Quiet run verbs, early URL checks and shared EPUB reading</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/CalibreQuarry/5.24.2</id>
+    <title>CalibreQuarry 5.24.2: Refuse bad ids and unreadable files cleanly</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/CalibreQuarry/5.24.1</id>
+    <title>CalibreQuarry 5.24.1: Keep reports and receipts from overwriting the library</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/CalibreQuarry/5.24.0</id>
+    <title>CalibreQuarry 5.24.0: The relations mode (#388 consumer</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/Quire/1.12.0</id>
+    <title>Quire 1.12.0: Preserve the offline currency cache and report refresh results</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/Quire/1.11.6</id>
+    <title>Quire 1.11.6: Bound recursion in unit calculations</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/Quire/1.11.5</id>
+    <title>Quire 1.11.5: Keep selection sums in sync with displayed answers</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/Quire/1.11.4</id>
+    <title>Quire 1.11.4: Fix forward references and CLI paths, and verify build requirements</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/cquarry/3.13.10</id>
+    <title>cquarry 3.13.10: Internal hygiene cuts and shared-helper reuse (#395, #421, #422</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/cquarry/3.13.9</id>
+    <title>cquarry 3.13.9: Containment, recovery, and read-side audit fixes (#387, #407-#410, #412-#413</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/cquarry/3.13.8</id>
+    <title>cquarry 3.13.8: Strengthen regression coverage and read-only import fences (#414, PR #428</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/cquarry/3.13.7</id>
+    <title>cquarry 3.13.7: Batch full-text format lookups and reuse scoped work (#388, PR #426</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/cquarry/3.13.6</id>
+    <title>cquarry 3.13.6: Preserve publication dates and escape citation fields once (#411, PR #424</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/cquarry/3.13.5</id>
+    <title>cquarry 3.13.5: Shared write-side preference reads and journal UUID lookup (#394, PR #418</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/cquarry/3.13.4</id>
+    <title>cquarry 3.13.4: Read-side ID validation and annotation-schema handling (#399, #396</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/cquarry-plugins/0.34.0</id>
+    <title>cquarry-plugins 0.34.0: The stale-candidate digest gate (#130</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/dragon-agents/1.11.2</id>
+    <title>dragon-agents 1.11.2: The audit-method polish wave: canary findings, surface refreshes, and the codex propagation gap closed</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-29/dragon-agents/codex/0.3.12</id>
+    <title>dragon-agents codex 0.3.12: Propagate the audit-method polish wave and close the v1.11.1 gap</title>
+    <updated>2026-12-29T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/CalibreQuarry/5.23.0</id>
+    <title>CalibreQuarry 5.23.0: The quality report's CSV export and pagination (#374</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/CalibreQuarry/5.22.1</id>
+    <title>CalibreQuarry 5.22.1: The qualification lane's first catch</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/CalibreQuarry/5.22.0</id>
+    <title>CalibreQuarry 5.22.0: The version repository surface (#389 consumer</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/CalibreQuarry/5.21.0</id>
+    <title>CalibreQuarry 5.21.0: The review queue (#374 slice 2</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/CalibreQuarry/5.20.0</id>
+    <title>CalibreQuarry 5.20.0: The EPUB technical-quality report (#374 core</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
   <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-28/CalibreQuarry/5.19.1</id>
     <title>CalibreQuarry 5.19.1: The cover fixes ride the vir-tui floor</title>
@@ -44,6 +188,24 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Carrel-calibre-web/0.6.54</id>
+    <title>Carrel-calibre-web 0.6.54: The reference-expansion regex screen</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Carrel-calibre-web/0.6.53</id>
+    <title>Carrel-calibre-web 0.6.53: The series rebuild opens its own handle</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Commonplace/0.14.0</id>
+    <title>Commonplace 0.14.0: Get help and completion from the CLI itself</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-28/Commonplace/0.13.1</id>
     <title>Commonplace 0.13.1: Keep exports, settings, and tags intact</title>
     <updated>2026-12-28T00:00:00Z</updated>
@@ -68,243 +230,81 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Docket/1.2.0</id>
+    <title>Docket 1.2.0: Next and Previous project jump between visible headers in document order (Ctrl+Down and Ctrl+Up, with menu entries in the Outline section).</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Docket/1.1.7</id>
+    <title>Docket 1.1.7: Editing a filtered list keeps the query ruling visibility.</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Docket/1.1.6</id>
+    <title>Docket 1.1.6: Trailing blank items survive every round trip.</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Hermitage/1.9.0</id>
+    <title>Hermitage 1.9.0: The separator-aware genre browser and the 2.19.2 floor (#12, #13, #15)</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Quire/1.11.3</id>
+    <title>Quire 1.11.3: Keep reference renumbering in undo history</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Quire/1.11.2</id>
+    <title>Quire 1.11.2: Preserve quantity precision and reject missing currency rates</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/Quire/1.11.1</id>
+    <title>Quire 1.11.1: Protect sheet files from silent data loss</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/bindery-cli/1.47.0</id>
+    <title>bindery-cli 1.47.0: Verify markup semantics, links, and nav (#314 slice 2</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/bindery-cli/1.46.0</id>
+    <title>bindery-cli 1.46.0: Multi-document split plans (#292/#316 slice</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/bindery-cli/1.45.0</id>
+    <title>bindery-cli 1.45.0: Finding deltas and source-bound repair plans (#315</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/bindery-cli/1.44.0</id>
+    <title>bindery-cli 1.44.0: The reviewed split: plan authoring and execution (#290/#291</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2026:2026-12-28/bindery-cli/1.43.0</id>
+    <title>bindery-cli 1.43.0: The profile-aware technical quality grade (#288</title>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2026:2026-12-28/bindery-cli/1.42.0</id>
     <title>bindery-cli 1.42.0: Bounded passage search with evidence locators (#313</title>
     <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/bindery-cli/1.41.0</id>
-    <title>bindery-cli 1.41.0: The restoration-workbench capability contract (#318</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/bindery-cli/1.40.0</id>
-    <title>bindery-cli 1.40.0: Add the source/candidate preservation proof (verify verb</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/cquarry/3.11.0</id>
-    <title>cquarry 3.11.0: Stable edition-bound citations (#392 foundation</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/cquarry/3.10.0</id>
-    <title>cquarry 3.10.0: The opt-in bibliographic relationship catalogue (#388</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/cquarry/3.9.0</id>
-    <title>cquarry 3.9.0: Verify the preservation ledger in one structured pass</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/cquarry-plugins/0.29.0</id>
-    <title>cquarry-plugins 0.29.0: Declare every plugin's verbs in its manifests (#174</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/cquarry-plugins/0.28.0</id>
-    <title>cquarry-plugins 0.28.0: Verify changed EPUBs through the bindery bridge before they install</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/cquarry-plugins/0.27.9</id>
-    <title>cquarry-plugins 0.27.9: Repair the audit wave's CLI contract defects</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/dragon-agents/1.11.1</id>
-    <title>dragon-agents 1.11.1: The tool-trap charter wave: the rg replace-flag recurrence and the gh isLatest gap</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.14.1</id>
-    <title>vir-tui 2.14.1: The real diacritic table and per-process image ids</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.14.0</id>
-    <title>vir-tui 2.14.0: Unicode-placeholder display: images inside the text flow</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.13.1</id>
-    <title>vir-tui 2.13.1: Reserve the beside block before the host's text</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.13.0</id>
-    <title>vir-tui 2.13.0: Place an image beside the host's text</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.12.5</id>
-    <title>vir-tui 2.12.5: Transmit AND display: the a=T action key</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.12.4</id>
-    <title>vir-tui 2.12.4: Restore the placement head's f= comma</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.12.3</id>
-    <title>vir-tui 2.12.3: Send pixel dimensions only where the protocol wants them</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.12.2</id>
-    <title>vir-tui 2.12.2: Quiet the graphics placement responses</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.12.1</id>
-    <title>vir-tui 2.12.1: Declare the Kitty wire format on placed images</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-28/vir-tui/2.12.0</id>
-    <title>vir-tui 2.12.0: Edit the middle of a boxed prompt and place images through Kitty graphics</title>
-    <updated>2026-12-28T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.16.1</id>
-    <title>CalibreQuarry 5.16.1: Drop the review-queue screen-reopen workaround</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.16.0</id>
-    <title>CalibreQuarry 5.16.0: Record preservation receipts from write workflows</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.15.0</id>
-    <title>CalibreQuarry 5.15.0: Pick, review and format books in one command</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.14.1</id>
-    <title>CalibreQuarry 5.14.1: One way to choose books, and corrected docs</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.14.0</id>
-    <title>CalibreQuarry 5.14.0: Finish what a crash interrupted</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.13.3</id>
-    <title>CalibreQuarry 5.13.3: Reports that match what was checked</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.13.2</id>
-    <title>CalibreQuarry 5.13.2: Keep files and paths where you left them</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.13.1</id>
-    <title>CalibreQuarry 5.13.1: Edit only the books and values you chose</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.13.0</id>
-    <title>CalibreQuarry 5.13.0: Scoped reads and typed operation descriptions</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.12.0</id>
-    <title>CalibreQuarry 5.12.0: Review batches and run plugins in the TUI</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.11.0</id>
-    <title>CalibreQuarry 5.11.0: Show a book as a card</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.10.0</id>
-    <title>CalibreQuarry 5.10.0: Show batch status and resume</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.9.0</id>
-    <title>CalibreQuarry 5.9.0: Preview and apply a whole batch's curation</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.8.0</id>
-    <title>CalibreQuarry 5.8.0: Plan and stage intake folders</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.7.0</id>
-    <title>CalibreQuarry 5.7.0: Stage and verify reconcile and flush writes</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/CalibreQuarry/5.6.0</id>
-    <title>CalibreQuarry 5.6.0: Compare two copies of a PDF</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/Colophon/2.7.0</id>
-    <title>Colophon 2.7.0: Keep every captured note and highlight</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/Colophon/2.6.3</id>
-    <title>Colophon 2.6.3: Read sidecars without running them</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/Commonplace/0.10.0</id>
-    <title>Commonplace 0.10.0: Tag, bookmark, rename, and trace notes</title>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2026:2026-12-27/Commonplace/0.9.0</id>
-    <title>Commonplace 0.9.0: Give notes a typeset page and fix dark mode</title>
-    <updated>2026-12-27T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
 </feed>
