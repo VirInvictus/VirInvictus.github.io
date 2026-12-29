@@ -9,7 +9,7 @@ permalink: /codex/cquarry-plugins/
 
 <p class="codex-meta">Python (stdlib) <span class="stack-sep">·</span> GPL-3 <span class="stack-sep">·</span> <span class="status">active</span></p>
 
-CalibreQuarry's plugin system loads git-sourced tools from a manifest, and this repository is its collection: ports of kiwidude68's Calibre plugins (Quality Check, Extract ISBN, Find Duplicates, Count Pages, Modify EPUB, Manage Series) alongside library-specific curation tools that started life as CalibreQuarry companion scripts. Everything here is GPL-3, one plugin per directory, with upstream attribution carried per plugin.
+CalibreQuarry's plugin system loads git-sourced tools from a manifest, and this repository is its collection: ports of kiwidude68's Calibre plugins (Quality Check, Extract ISBN, Find Duplicates, Count Pages, Modify EPUB, Manage Series, Resize Cover, Import List) alongside library-specific curation tools that started life as CalibreQuarry companion scripts, plus Tag Mapper, which was written here. Everything here is GPL-3, one plugin per directory, with upstream attribution carried per plugin.
 
 ## Start here
 
