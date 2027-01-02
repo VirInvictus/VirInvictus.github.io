@@ -20,6 +20,12 @@
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
   <entry>
+    <id>tag:virinvictus.github.io,2027:2027-01-02/bindery-cli/1.58.0</id>
+    <title>bindery-cli 1.58.0: Recover readable content from damaged EPUB files</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
     <id>tag:virinvictus.github.io,2027:2027-01-02/bindery-cli/1.57.0</id>
     <title>bindery-cli 1.57.0: Review and approve repairs in the terminal</title>
     <updated>2027-01-02T00:00:00Z</updated>
@@ -70,6 +76,30 @@
   <entry>
     <id>tag:virinvictus.github.io,2027:2027-01-02/bindery-cli/1.50.0</id>
     <title>bindery-cli 1.50.0: Preserve navigation landmark names when repairing EPUB 3</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2027:2027-01-02/cquarry/3.24.0</id>
+    <title>cquarry 3.24.0: Move versions between the repository and BagIt bags</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2027:2027-01-02/cquarry/3.23.5</id>
+    <title>cquarry 3.23.5: Read only the selected books, and tidy internals</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2027:2027-01-02/cquarry/3.23.4</id>
+    <title>cquarry 3.23.4: Fix merge previews, CFI ranges, and quiet wrong answers</title>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
+  </entry>
+  <entry>
+    <id>tag:virinvictus.github.io,2027:2027-01-02/cquarry/3.23.3</id>
+    <title>cquarry 3.23.3: Keep file changes inside one book's folder</title>
     <updated>2027-01-02T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
@@ -274,36 +304,6 @@
   <entry>
     <id>tag:virinvictus.github.io,2027:2027-01-01/cquarry/3.22.1</id>
     <title>cquarry 3.22.1: Merge safety, BagIt validation, and scoped full-text reads</title>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2027:2027-01-01/cquarry/3.22.0</id>
-    <title>cquarry 3.22.0: Select identifiers safely in composite searches</title>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2027:2027-01-01/cquarry/3.21.1</id>
-    <title>cquarry 3.21.1: Keep a book's files when another book shares its folder</title>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2027:2027-01-01/cquarry/3.21.0</id>
-    <title>cquarry 3.21.0: Merge duplicate books into one record</title>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2027:2027-01-01/cquarry/3.20.0</id>
-    <title>cquarry 3.20.0: Carry highlights and bookmarks between merged books</title>
-    <updated>2027-01-01T00:00:00Z</updated>
-    <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
-  </entry>
-  <entry>
-    <id>tag:virinvictus.github.io,2027:2027-01-01/cquarry/3.19.1</id>
-    <title>cquarry 3.19.1: Re-key an author's sort name on rename</title>
     <updated>2027-01-01T00:00:00Z</updated>
     <link rel="alternate" href="https://virinvictus.github.io/patchnotes/"/>
   </entry>
